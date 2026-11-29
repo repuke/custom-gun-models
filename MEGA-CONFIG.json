@@ -1,0 +1,2131 @@
+{
+  "replacement_rules": [
+    {
+      "type": "group",
+      "name": "Weapon Models",
+      "expanded": true,
+      "children": [
+        {
+          "type": "group",
+          "name": "Assault Rifles",
+          "expanded": true,
+          "children": [
+            {
+              "type": "group",
+              "name": "AK-105",
+              "expanded": false,
+              "children": [
+                {
+                  "name": "Remove default AK-105 mesh",
+                  "replace_ids": [
+                    105190109814524,
+                    118110535180649,
+                    74383930549707,
+                    93531046049238,
+                    132529074488729,
+                    115308998279194,
+                    89661821683777,
+                    72493930603746,
+                    91895782843157,
+                    82980362406563,
+                    138623198992969,
+                    105251961515223,
+                    11841390400,
+                    11841389353,
+                    11841388385,
+                    11841390967,
+                    11841388804,
+                    11841388407,
+                    109194962831398,
+                    122723312886714,
+                    72332341706087,
+                    5173454393,
+                    5173454066
+                  ],
+                  "mode": "id",
+                  "enabled": true
+                },
+                {
+                  "name": "Gun body framework 1",
+                  "replace_ids": [
+                    105190109814524
+                  ],
+                  "mode": "cdn",
+                  "enabled": true,
+                  "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/ak105/gun-body-framework-1.obj"
+                },
+                {
+                  "name": "Gun body framework 2",
+                  "replace_ids": [
+                    91895782843157
+                  ],
+                  "mode": "cdn",
+                  "enabled": true,
+                  "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/ak105/gun-body-framework-2.obj"
+                },
+                {
+                  "name": "Magazine",
+                  "replace_ids": [
+                    132529074488729
+                  ],
+                  "mode": "cdn",
+                  "enabled": true,
+                  "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/ak105/magazine.obj"
+                }
+              ]
+            },
+            {
+              "type": "group",
+              "name": "AS Val (Satanic)",
+              "expanded": false,
+              "children": [
+                {
+                  "name": "AS Val body",
+                  "replace_ids": [
+                    110851932589511
+                  ],
+                  "mode": "cdn",
+                  "enabled": true,
+                  "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/asval/asval-main.obj"
+                },
+                {
+                  "name": "AS Val barrel",
+                  "replace_ids": [
+                    138309213259783
+                  ],
+                  "mode": "cdn",
+                  "enabled": true,
+                  "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/asval/barrel.obj"
+                },
+                {
+                  "name": "AS Val handguard",
+                  "replace_ids": [
+                    137629497500873
+                  ],
+                  "mode": "cdn",
+                  "enabled": true,
+                  "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/asval/handguard.obj"
+                }
+              ]
+            },
+            {
+              "type": "group",
+              "name": "Abyssal Neowulf ECR (MADESUMNOISE)",
+              "expanded": false,
+              "children": [
+                {
+                  "name": "Remove default Neowulf parts (set 1)",
+                  "replace_ids": [
+                    139517681905131,
+                    82271025092362,
+                    121903910338318,
+                    102048014847981,
+                    111348260733256,
+                    130742864106183,
+                    94906075705248,
+                    122784273921608,
+                    91236118384525,
+                    81585282141106,
+                    129061061715114,
+                    77393036202975,
+                    110942141303412,
+                    76935181591781,
+                    133713967721041,
+                    90141469391090,
+                    92955487077142,
+                    113939572923223,
+                    97566291583287,
+                    75850398303347,
+                    83426938506282,
+                    134718356681555,
+                    72060557663961,
+                    134109723400189,
+                    80270623786829,
+                    84186241171023,
+                    79518136777319,
+                    137264745677066,
+                    105710901125716,
+                    82570425664798,
+                    85108440090108,
+                    112934980702406
+                  ],
+                  "mode": "id",
+                  "enabled": false
+                },
+                {
+                  "name": "Remove default Neowulf parts (set 2)",
+                  "replace_ids": [
+                    76032326477723,
+                    85622799912136,
+                    105172931893054,
+                    102703573850455,
+                    99260639965605,
+                    74864569522140,
+                    14317823274,
+                    11195516398
+                  ],
+                  "mode": "id",
+                  "enabled": false
+                },
+                {
+                  "name": "Remove default Neowulf parts (set 3)",
+                  "replace_ids": [
+                    134649354677265,
+                    78486166792864,
+                    99845279926298,
+                    17724938473,
+                    11841393283,
+                    11841388795,
+                    78104268911907,
+                    11841392845,
+                    138384240832659,
+                    111010041364610,
+                    88973041647543,
+                    94327485827335,
+                    91627691758318,
+                    135757810468851,
+                    77594030658942,
+                    89121656731662,
+                    10682557537,
+                    120783759765909,
+                    11841392856,
+                    108192448919854,
+                    139682736662610,
+                    74387583225428,
+                    82848310957946,
+                    99099563962701,
+                    11841392045,
+                    117210674994812,
+                    97077538685802,
+                    71181894082372,
+                    84012185623680,
+                    120205859919593,
+                    89290210635737,
+                    104263187375172,
+                    125197738472588,
+                    92343586198514,
+                    99395188962933,
+                    111331317943411,
+                    71615061182711,
+                    118897609288665,
+                    127348203725162,
+                    111009431607203,
+                    81852063362216
+                  ],
+                  "mode": "id",
+                  "enabled": false
+                },
+                {
+                  "name": "Abyssal handguard",
+                  "replace_ids": [
+                    89290210635737
+                  ],
+                  "mode": "cdn",
+                  "enabled": false,
+                  "cdn_url": "https://raw.githubusercontent.com/hahahaahhahaahhahahahha/xoxo-config/refs/heads/main/abyssal%20handgaurd.obj"
+                },
+                {
+                  "name": "Jellyfish magazine",
+                  "replace_ids": [
+                    131336005412236
+                  ],
+                  "mode": "cdn",
+                  "enabled": false,
+                  "cdn_url": "https://raw.githubusercontent.com/hahahaahhahaahhahahahha/xoxo-config/refs/heads/main/jellyfish%20mag.obj"
+                },
+                {
+                  "name": "Abyssal barrel",
+                  "replace_ids": [
+                    139682736662610,
+                    104269594108255
+                  ],
+                  "mode": "cdn",
+                  "enabled": false,
+                  "cdn_url": "https://raw.githubusercontent.com/hahahaahhahaahhahahahha/xoxo-config/refs/heads/main/abyssal%20barrel.obj"
+                },
+                {
+                  "name": "Abyssal stock",
+                  "replace_ids": [
+                    73604567368723,
+                    117210674994812
+                  ],
+                  "mode": "cdn",
+                  "enabled": false,
+                  "cdn_url": "https://raw.githubusercontent.com/hahahaahhahaahhahahahha/xoxo-config/refs/heads/main/abyssal%20stock%20version3.obj"
+                },
+                {
+                  "name": "Abyssal stock part",
+                  "replace_ids": [
+                    98451836713711
+                  ],
+                  "mode": "cdn",
+                  "enabled": false,
+                  "cdn_url": "https://raw.githubusercontent.com/hahahaahhahaahhahahahha/xoxo-config/refs/heads/main/stock%20part%20abyssal5.obj"
+                },
+                {
+                  "name": "Abyssal lower receiver",
+                  "replace_ids": [
+                    87874553953839
+                  ],
+                  "mode": "cdn",
+                  "enabled": false,
+                  "cdn_url": "https://raw.githubusercontent.com/hahahaahhahaahhahahahha/xoxo-config/refs/heads/main/lower%20abyssal%20final%202.obj"
+                },
+                {
+                  "name": "Abyssal upper receiver",
+                  "replace_ids": [
+                    11841392856
+                  ],
+                  "mode": "cdn",
+                  "enabled": false,
+                  "cdn_url": "https://raw.githubusercontent.com/hahahaahhahaahhahahahha/xoxo-config/refs/heads/main/body%20upper1.obj"
+                },
+                {
+                  "name": "Abyssal grip",
+                  "replace_ids": [
+                    88973041647543
+                  ],
+                  "mode": "cdn",
+                  "enabled": false,
+                  "cdn_url": "https://raw.githubusercontent.com/hahahaahhahaahhahahahha/xoxo-config/refs/heads/main/abyssal%20grip.obj"
+                },
+                {
+                  "name": "Abyssal trigger",
+                  "replace_ids": [
+                    127348203725162
+                  ],
+                  "mode": "cdn",
+                  "enabled": false,
+                  "cdn_url": "https://raw.githubusercontent.com/hahahaahhahaahhahahahha/xoxo-config/refs/heads/main/trigger%20might%20be%204%20much.obj"
+                }
+              ]
+            },
+            {
+              "type": "group",
+              "name": "C7A2",
+              "expanded": false,
+              "children": [
+                {
+                  "name": "Remove default C7A2 mesh",
+                  "replace_ids": [
+                    9803286276,
+                    11195516461,
+                    11195517229,
+                    11195517242,
+                    11195517251,
+                    11195518227,
+                    11195518233,
+                    11195520755,
+                    11195520760,
+                    11195520774,
+                    11195522456,
+                    11195526456,
+                    89239671302669,
+                    121904855435528,
+                    11195516387,
+                    11195525292,
+                    11195520751,
+                    10658570341,
+                    10658570389,
+                    10658570415,
+                    10658570461,
+                    10658570463,
+                    10658570561,
+                    10682556564,
+                    10682556570,
+                    10682556581,
+                    10682557224,
+                    10682557250,
+                    10682557356,
+                    10682557417,
+                    10682557436,
+                    10682557486,
+                    10682557537,
+                    10682557560,
+                    10682557675,
+                    11841388795,
+                    11859753479,
+                    11859753593,
+                    11859753675,
+                    11859753692,
+                    17724938473,
+                    17724938485,
+                    71615061182711,
+                    72975211244535,
+                    78104268911907,
+                    80270623786829,
+                    89371708926614,
+                    95751399919785,
+                    96906329000450,
+                    105024319488690,
+                    111009431607203,
+                    118245399792863,
+                    123763887893852,
+                    127348203725162,
+                    130344592564935,
+                    10682557370,
+                    10682557235,
+                    10682557230
+                  ],
+                  "mode": "id",
+                  "enabled": false
+                },
+                {
+                  "name": "Magazine",
+                  "replace_ids": [
+                    129442528868139
+                  ],
+                  "mode": "cdn",
+                  "enabled": false,
+                  "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/c7a2/magazine.obj"
+                },
+                {
+                  "name": "C7 body",
+                  "replace_ids": [
+                    87874553953839
+                  ],
+                  "mode": "cdn",
+                  "enabled": false,
+                  "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/c7a2/c7.obj"
+                },
+                {
+                  "name": "Charging handle",
+                  "replace_ids": [
+                    120783759765909
+                  ],
+                  "mode": "cdn",
+                  "enabled": false,
+                  "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/c7a2/charging-handle.obj"
+                },
+                {
+                  "name": "Gun body framework",
+                  "replace_ids": [
+                    11195519760
+                  ],
+                  "mode": "cdn",
+                  "enabled": false,
+                  "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/c7a2/gun-body-framework.obj"
+                },
+                {
+                  "name": "Internal structure",
+                  "replace_ids": [
+                    10702844719
+                  ],
+                  "mode": "cdn",
+                  "enabled": false,
+                  "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/c7a2/internal-structure.obj"
+                }
+              ]
+            },
+            {
+              "type": "group",
+              "name": "C25",
+              "expanded": false,
+              "children": [
+                {
+                  "name": "Remove default C25 mesh",
+                  "replace_ids": [
+                    11195518249,
+                    74172440579943,
+                    74256036366526,
+                    74337045477328,
+                    74859383615019,
+                    77299583231397,
+                    79051336818329,
+                    79410003917755,
+                    79959724452915,
+                    81650368359868,
+                    83550137677694,
+                    85007247332350,
+                    88263411385057,
+                    89319670372547,
+                    89725220876836,
+                    90532659348894,
+                    92030168264130,
+                    92538403676558,
+                    93015944840377,
+                    93087821167040,
+                    93527549943154,
+                    98513896091363,
+                    101934422517203,
+                    102980128607161,
+                    105602413660926,
+                    105917475284496,
+                    107142411132121,
+                    107657798873068,
+                    109516165380965,
+                    112443554104332,
+                    114216866863385,
+                    115197242650320,
+                    121636200069475,
+                    122978762432647,
+                    129439155229301,
+                    131703851299727,
+                    133264936956535,
+                    133544668803572,
+                    134425611125230,
+                    134926645532534,
+                    135212945378704,
+                    135592572631862,
+                    135671105957863,
+                    136366939158881,
+                    139064417235332,
+                    139340787867627
+                  ],
+                  "mode": "id",
+                  "enabled": false
+                },
+                {
+                  "name": "Gun body framework 1",
+                  "replace_ids": [
+                    133677352806453
+                  ],
+                  "mode": "cdn",
+                  "enabled": false,
+                  "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/c25/gun-body-framework-1.obj"
+                },
+                {
+                  "name": "Gun body framework 2",
+                  "replace_ids": [
+                    3182689627122790
+                  ],
+                  "mode": "cdn",
+                  "enabled": false,
+                  "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/c25/gun-body-framework-2.obj"
+                },
+                {
+                  "name": "Transparent receiver",
+                  "replace_ids": [
+                    110752351185487
+                  ],
+                  "mode": "cdn",
+                  "enabled": false,
+                  "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/c25/transparent-receiver.obj"
+                }
+              ]
+            },
+            {
+              "type": "group",
+              "name": "C25 Bunny",
+              "expanded": false,
+              "children": [
+                {
+                  "name": "Remove default C25 Bunny mesh",
+                  "replace_ids": [
+                    86418872870577,
+                    89725220876836,
+                    98176923302829,
+                    109516165380965,
+                    113711863650473,
+                    131703851299727,
+                    114216866863385,
+                    74337045477328,
+                    139064417235332,
+                    89319670372547,
+                    85007247332350,
+                    112443554104332,
+                    77299583231397,
+                    108002063862588,
+                    134896238086931,
+                    92030168264130,
+                    88263411385057,
+                    93087821167040,
+                    133677352806453,
+                    90532659348894,
+                    107657798873068,
+                    93527549943154,
+                    105917475284496,
+                    83550137677694,
+                    93015944840377,
+                    133264936956535,
+                    98513896091363,
+                    134926645532534,
+                    79959724452915,
+                    82689627122790,
+                    79051336818329,
+                    135212945378704,
+                    74859383615019,
+                    129439155229301,
+                    79410003917755,
+                    133544668803572,
+                    102980128607161,
+                    93392368175767,
+                    115197242650320,
+                    135592572631862,
+                    110752351185487
+                  ],
+                  "mode": "id",
+                  "enabled": false
+                },
+                {
+                  "name": "Bunny C25 body",
+                  "replace_ids": [
+                    101934422517203
+                  ],
+                  "mode": "cdn",
+                  "enabled": false,
+                  "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/bunny-c25/c25.obj"
+                },
+                {
+                  "name": "Bunny details",
+                  "replace_ids": [
+                    120190097660161
+                  ],
+                  "mode": "cdn",
+                  "enabled": false,
+                  "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/bunny-c25/bunnies.obj"
+                }
+              ]
+            },
+            {
+              "type": "group",
+              "name": "C25 Dragon",
+              "expanded": false,
+              "children": [
+                {
+                  "name": "Remove default C25 Dragon mesh",
+                  "replace_ids": [
+                    11195518249,
+                    74172440579943,
+                    74256036366526,
+                    74337045477328,
+                    74859383615019,
+                    77299583231397,
+                    79051336818329,
+                    79410003917755,
+                    79959724452915,
+                    81650368359868,
+                    83550137677694,
+                    85007247332350,
+                    88263411385057,
+                    89319670372547,
+                    89725220876836,
+                    90532659348894,
+                    92030168264130,
+                    92538403676558,
+                    93015944840377,
+                    93087821167040,
+                    93527549943154,
+                    98513896091363,
+                    101934422517203,
+                    102980128607161,
+                    105602413660926,
+                    105917475284496,
+                    107142411132121,
+                    107657798873068,
+                    109516165380965,
+                    112443554104332,
+                    114216866863385,
+                    115197242650320,
+                    121636200069475,
+                    122978762432647,
+                    129439155229301,
+                    131703851299727,
+                    133264936956535,
+                    133544668803572,
+                    134425611125230,
+                    134926645532534,
+                    135212945378704,
+                    135592572631862,
+                    135671105957863,
+                    136366939158881,
+                    139064417235332,
+                    139340787867627,
+                    110752351185487,
+                    133677352806453,
+                    3182689627122790,
+                    70572000615025,
+                    136937482417392,
+                    94049414565869,
+                    93256391161382,
+                    119186075344470,
+                    121650917430050
+                  ],
+                  "mode": "id",
+                  "enabled": true
+                },
+                {
+                  "name": "Grip",
+                  "replace_ids": [
+                    110752351185487
+                  ],
+                  "mode": "cdn",
+                  "enabled": true,
+                  "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/dragon-c25/grip.obj"
+                },
+                {
+                  "name": "Handguard",
+                  "replace_ids": [
+                    93015944840377
+                  ],
+                  "mode": "cdn",
+                  "enabled": true,
+                  "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/dragon-c25/handguard.obj"
+                },
+                {
+                  "name": "Magazine",
+                  "replace_ids": [
+                    95998685460289
+                  ],
+                  "mode": "cdn",
+                  "enabled": true,
+                  "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/dragon-c25/magazine.obj"
+                },
+                {
+                  "name": "Stock",
+                  "replace_ids": [
+                    81650368359868
+                  ],
+                  "mode": "cdn",
+                  "enabled": true,
+                  "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/dragon-c25/stock.obj"
+                },
+                {
+                  "name": "Upper receiver",
+                  "replace_ids": [
+                    101934422517203
+                  ],
+                  "mode": "cdn",
+                  "enabled": true,
+                  "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/dragon-c25/upper.obj"
+                }
+              ]
+            },
+            {
+              "type": "group",
+              "name": "Neowulf ECR",
+              "expanded": false,
+              "children": [
+                {
+                  "name": "Remove default Neowulf ECR mesh",
+                  "replace_ids": [
+                    76032326477723,
+                    85622799912136,
+                    98451836713711,
+                    118989432392916
+                  ],
+                  "mode": "id",
+                  "enabled": true
+                },
+                {
+                  "name": "Bottom tube",
+                  "replace_ids": [
+                    82848310957946
+                  ],
+                  "mode": "cdn",
+                  "enabled": true,
+                  "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/neowulf/bottom-tube.obj"
+                },
+                {
+                  "name": "Top tube",
+                  "replace_ids": [
+                    89290210635737
+                  ],
+                  "mode": "cdn",
+                  "enabled": true,
+                  "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/neowulf/top-tube.obj"
+                },
+                {
+                  "name": "Magazine",
+                  "replace_ids": [
+                    84012185623680,
+                    131336005412236
+                  ],
+                  "mode": "cdn",
+                  "enabled": true,
+                  "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/neowulf/magazine.obj"
+                },
+                {
+                  "name": "Stock",
+                  "replace_ids": [
+                    117210674994812,
+                    73604567368723
+                  ],
+                  "mode": "cdn",
+                  "enabled": true,
+                  "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/neowulf/stock.obj"
+                },
+                {
+                  "name": "Upper receiver",
+                  "replace_ids": [
+                    11841392856
+                  ],
+                  "mode": "cdn",
+                  "enabled": true,
+                  "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/neowulf/upper-receiver.obj"
+                }
+              ]
+            },
+            {
+              "type": "group",
+              "name": "Satanic Neowulf ECR",
+              "expanded": false,
+              "children": [
+                {
+                  "name": "Remove default Satanic Neowulf ECR mesh",
+                  "replace_ids": [
+                    120783759765909,
+                    113257420198533,
+                    91627691758318,
+                    132041511887479,
+                    79261416780912,
+                    11195516398,
+                    135655198302737,
+                    71234565442023,
+                    78486166792864,
+                    85435589256390,
+                    78104268911907,
+                    72060557663961,
+                    85454134913390,
+                    11841393283,
+                    71181894082372,
+                    100778828665647,
+                    11841392845,
+                    104263187375172,
+                    134718356681555,
+                    11841392856,
+                    75356445931963,
+                    94327485827335,
+                    85108440090108,
+                    11841388795,
+                    111009431607203,
+                    139682736662610,
+                    125197738472588,
+                    72068134047191,
+                    81701168226946,
+                    17724938473,
+                    127348203725162,
+                    123763887893852,
+                    82848310957946,
+                    11841392045,
+                    71615061182711,
+                    10682557537,
+                    88973041647543
+                  ],
+                  "mode": "id",
+                  "enabled": false
+                },
+                {
+                  "name": "Bodyframe",
+                  "replace_ids": [
+                    89290210635737
+                  ],
+                  "mode": "cdn",
+                  "enabled": false,
+                  "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/satanic-neowulf/bodyframe.obj"
+                },
+                {
+                  "name": "Satanic symbols",
+                  "replace_ids": [
+                    87874553953839
+                  ],
+                  "mode": "cdn",
+                  "enabled": false,
+                  "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/satanic-neowulf/satanic-symbols.obj"
+                },
+                {
+                  "name": "Chains",
+                  "replace_ids": [
+                    120205859919593
+                  ],
+                  "mode": "cdn",
+                  "enabled": false,
+                  "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/satanic-neowulf/chains.obj"
+                }
+              ]
+            },
+            {
+              "type": "group",
+              "name": "Spear LT",
+              "expanded": false,
+              "children": [
+                {
+                  "name": "Remove default Spear LT mesh",
+                  "replace_ids": [
+                    91882564460076,
+                    100179465789355,
+                    81591725650060,
+                    73168602991557,
+                    87516164335511,
+                    90833023490300,
+                    70498140367650,
+                    96572222806707,
+                    87046221550871,
+                    73023522282647,
+                    136437346757182,
+                    118226237656186,
+                    78241118571479,
+                    130573289603670,
+                    101175516726901,
+                    108943089900789,
+                    122691788860554,
+                    107771268082942,
+                    111803547017743,
+                    84968468874324,
+                    127264270809097,
+                    131616950438794,
+                    138372684514530,
+                    119818551177239,
+                    107013907391995,
+                    109890501125720,
+                    72793907141587,
+                    117142397068621,
+                    123328168869482,
+                    140304376264651,
+                    131061743304730,
+                    115624711029563,
+                    81708090426795,
+                    118387192662068,
+                    89076556077014,
+                    136065696961925,
+                    105380288854676,
+                    113663061518404,
+                    85428980118438,
+                    90383119417062,
+                    107979427675823,
+                    86477683725820,
+                    89715493125039,
+                    73717014588204,
+                    72048215623679,
+                    138886643904119,
+                    86868490372068,
+                    103556874515612,
+                    73718469927835,
+                    110942141303412
+                  ],
+                  "mode": "id",
+                  "enabled": true
+                },
+                {
+                  "name": "Main body",
+                  "replace_ids": [
+                    99693279418158
+                  ],
+                  "mode": "cdn",
+                  "enabled": true,
+                  "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/spear-lt/mainbody.obj"
+                },
+                {
+                  "name": "Chains barrel",
+                  "replace_ids": [
+                    119474362131154
+                  ],
+                  "mode": "cdn",
+                  "enabled": true,
+                  "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/spear-lt/chains-barrel.obj"
+                },
+                {
+                  "name": "Vines barrel",
+                  "replace_ids": [
+                    113939572923223
+                  ],
+                  "mode": "cdn",
+                  "enabled": false,
+                  "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/spear-lt/vines-barrel.obj"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "name": "Snipers",
+          "expanded": true,
+          "children": [
+            {
+              "type": "group",
+              "name": "SSG-CSLR",
+              "expanded": false,
+              "children": [
+                {
+                  "name": "Remove default SSG-CSLR mesh",
+                  "replace_ids": [
+                    129061061715114,
+                    135584891209355,
+                    122432800403864,
+                    107912279628437,
+                    111462674329595,
+                    114303258194987,
+                    140472635853846,
+                    78609389836799,
+                    106133094726883,
+                    95103828221848,
+                    72771378805383,
+                    133647288630942,
+                    73710660502423,
+                    122820631077749,
+                    74840185716607,
+                    138894513279333,
+                    135739564162838,
+                    72455382821435,
+                    72257258725927,
+                    119373996990611,
+                    83554205437351,
+                    75532382467978,
+                    115681349121578,
+                    134638872569749
+                  ],
+                  "mode": "id",
+                  "enabled": true
+                },
+                {
+                  "name": "SSG no-scope model",
+                  "replace_ids": [
+                    118747751717697
+                  ],
+                  "mode": "cdn",
+                  "enabled": true,
+                  "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/ssg-cslr/ssg-noscope.obj"
+                }
+              ]
+            },
+            {
+              "type": "group",
+              "name": "SSG-TRG-42",
+              "expanded": false,
+              "children": [
+                {
+                  "name": "TRG-42 body",
+                  "replace_ids": [
+                    103921822846176
+                  ],
+                  "mode": "cdn",
+                  "enabled": true,
+                  "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/ssg-trg-42/trg-42.obj"
+                },
+                {
+                  "name": "TRG-42 attachments",
+                  "replace_ids": [
+                    5173476638
+                  ],
+                  "mode": "cdn",
+                  "enabled": true,
+                  "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/ssg-trg-42/attachments.obj"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "name": "Sights & Optics",
+      "expanded": true,
+      "children": [
+        {
+          "type": "group",
+          "name": "Sight replacements",
+          "expanded": false,
+          "children": [
+            {
+              "name": "EXPS3 Holo with delta reticle",
+              "replace_ids": [
+                2656896185
+              ],
+              "mode": "id",
+              "enabled": true,
+              "with_id": 2695037123
+            },
+            {
+              "name": "ACPG TA44 sight - Delta reticle",
+              "replace_ids": [
+                7647550977
+              ],
+              "mode": "id",
+              "enabled": true,
+              "with_id": 2695037123
+            },
+            {
+              "name": "Kosaku half OLED",
+              "replace_ids": [
+                105810456108218
+              ],
+              "mode": "id",
+              "enabled": true,
+              "with_id": 18912724882
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "name": "Sight removals",
+          "expanded": false,
+          "children": [
+            {
+              "name": "Remove Delta sights",
+              "replace_ids": [
+                96376274804632,
+                139865726470138,
+                90184737982230,
+                103782327175291,
+                113925576518944
+              ],
+              "mode": "id",
+              "enabled": true
+            },
+            {
+              "name": "Remove Coyote sights",
+              "replace_ids": [
+                84936888025039,
+                74127326161284,
+                118422812942847,
+                123073376860293,
+                112855479826151,
+                71804959139622
+              ],
+              "mode": "id",
+              "enabled": true
+            },
+            {
+              "name": "Remove Kosaku sights",
+              "replace_ids": [
+                134865285262497,
+                7605603475,
+                7605604580
+              ],
+              "mode": "id",
+              "enabled": true
+            },
+            {
+              "name": "Remove new sight set",
+              "replace_ids": [
+                120454048244894,
+                71881622337046,
+                138432033070942,
+                102994578542657,
+                99589189067912,
+                137264070788480,
+                71867745314920,
+                84722907498102,
+                77953612311832,
+                85063205239051,
+                99929897115456,
+                87965344087789,
+                123407720861552,
+                116187021832955,
+                121855007393763,
+                112503921564632,
+                87676346474040,
+                133692327542373,
+                100395326256575,
+                107852184959063,
+                108548347280076,
+                115701513160777,
+                106831922497062,
+                99809569356369,
+                101267733916928,
+                115410357337317,
+                138033038440301,
+                120161975513385,
+                91597105902818,
+                96684855191566,
+                119993560105909,
+                129056558037537,
+                104841038124328,
+                87244688651299,
+                123802890049670,
+                120919112776577,
+                135445550290081,
+                72098658808308,
+                82905285446771,
+                106699653467895,
+                120935506454191,
+                78232131198846,
+                84449712563725,
+                95841466098080,
+                78825112662182,
+                133819096595658,
+                104415743894097,
+                84742536042468,
+                122711840686044,
+                110434827990564,
+                73673959644110,
+                108707199954408,
+                130927711769961,
+                136517211178094,
+                100542479692549,
+                97407155323851,
+                95904880276268,
+                139606967347982,
+                88166521820424,
+                128367749112591,
+                95163591285570,
+                132983027843408,
+                102249924897585,
+                110046842899806,
+                133687267798462,
+                82869388405248,
+                28465212888497,
+                73400695462450,
+                138756853513549,
+                117283293638176,
+                72714521276028,
+                139463118996769,
+                2651989189,
+                1826224161,
+                1805072489
+              ],
+              "mode": "id",
+              "enabled": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "name": "Weapon Sounds",
+      "expanded": false,
+      "children": [
+        {
+          "type": "group",
+          "name": "Custom AR / SMG sounds (F4ULT)",
+          "expanded": false,
+          "children": [
+            {
+              "name": "C25",
+              "replace_ids": [
+                132885483989237
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://github.com/762x39z/gun-sound-phantom-forces/raw/refs/heads/main/c25.ogg"
+            },
+            {
+              "name": "AK-15",
+              "replace_ids": [
+                96906485318163
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://github.com/762x39z/gun-sound-phantom-forces/raw/refs/heads/main/ak15.ogg"
+            },
+            {
+              "name": "AK-47",
+              "replace_ids": [
+                17602206900
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://github.com/762x39z/gun-sound-phantom-forces/raw/refs/heads/main/ak47.ogg"
+            },
+            {
+              "name": "AK-107",
+              "replace_ids": [
+                17641126709
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://github.com/762x39z/gun-sound-phantom-forces/raw/refs/heads/main/ak107.ogg"
+            },
+            {
+              "name": "C7A2",
+              "replace_ids": [
+                16075135523
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://github.com/762x39z/gun-sound-phantom-forces/raw/refs/heads/main/c7a2.ogg"
+            },
+            {
+              "name": "M16A4",
+              "replace_ids": [
+                16075129011
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://github.com/762x39z/gun-sound-phantom-forces/raw/refs/heads/main/m16a4.ogg"
+            },
+            {
+              "name": "Executioner",
+              "replace_ids": [
+                2323962833
+              ],
+              "mode": "id",
+              "enabled": true,
+              "with_id": 18874786194
+            },
+            {
+              "name": "AK-12U",
+              "replace_ids": [
+                16075139878
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://github.com/762x39z/gun-sound-phantom-forces/raw/refs/heads/main/ak12u.ogg"
+            },
+            {
+              "name": "IA2 AR",
+              "replace_ids": [
+                86215296083702
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://github.com/762x39z/gun-sound-phantom-forces/raw/refs/heads/main/ia2%20ar.ogg"
+            },
+            {
+              "name": "STG 44",
+              "replace_ids": [
+                15548676127
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://github.com/762x39z/gun-sound-phantom-forces/raw/refs/heads/main/stg%2044.ogg"
+            },
+            {
+              "name": "Doombox",
+              "replace_ids": [
+                79971257421538
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://github.com/762x39z/gun-sound-phantom-forces/raw/refs/heads/main/doombox.ogg"
+            },
+            {
+              "name": "M7 NGSW",
+              "replace_ids": [
+                122577844167289
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://github.com/762x39z/gun-sound-phantom-forces/raw/refs/heads/main/m7%20ngsw.ogg"
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "name": "Gun sound pack (Bendur)",
+          "expanded": false,
+          "children": [
+            {
+              "name": "AK-105 -> R4C",
+              "replace_ids": [
+                17663399383
+              ],
+              "mode": "id",
+              "enabled": true,
+              "with_id": 18898883423
+            },
+            {
+              "name": "Tommy gun -> Skorpion",
+              "replace_ids": [
+                16075150705
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://github.com/qrhrqiohj/Fleasion-Asset-Dump/blob/main/Sounds/Mw2%20-%20Skorpion.ogg?raw=true"
+            },
+            {
+              "name": "G50 -> Vector K10",
+              "replace_ids": [
+                16075156353
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://github.com/qrhrqiohj/Fleasion-Asset-Dump/blob/main/Sounds/Bo2%20-%20Vector%20K10.ogg?raw=true"
+            },
+            {
+              "name": "G18C -> BO6 9mm",
+              "replace_ids": [
+                16075144842
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://github.com/hblkcat/John-Fleasion-Contributions/raw/refs/heads/main/Sounds/Weapon%20Sounds/Black%20Ops%206/bo6_weapon_dresden_fire.ogg?raw=true"
+            },
+            {
+              "name": "HAMR IAR -> X95 (Tarkov)",
+              "replace_ids": [
+                10972840437
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://github.com/qrhrqiohj/Fleasion-Asset-Dump/blob/main/Sounds/Unstable%20Branch%20-%20X95%20old.ogg?raw=true"
+            },
+            {
+              "name": "Stevens DB -> Remington R5 suppressed",
+              "replace_ids": [
+                16075149189
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://github.com/qrhrqiohj/Fleasion-Asset-Dump/blob/main/Sounds/Sgwc2%20-%20Remington%20R5%20Suppressed.ogg?raw=true"
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "name": "Neowulf ECR sound (choose one)",
+          "expanded": false,
+          "children": [
+            {
+              "name": "Custom Neowulf ECR",
+              "replace_ids": [
+                16075138319
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://github.com/762x39z/gun-sound-phantom-forces/raw/refs/heads/main/neowufl%20ecr.ogg"
+            },
+            {
+              "name": "Neowulf ECR -> STG44",
+              "replace_ids": [
+                16075138319
+              ],
+              "mode": "cdn",
+              "enabled": false,
+              "cdn_url": "https://github.com/qrhrqiohj/Fleasion-Asset-Dump/blob/main/Sounds/Waw%20-%20Stg44.ogg?raw=true"
+            },
+            {
+              "name": "Neowulf ECR -> C25 (Abyssal)",
+              "replace_ids": [
+                16075138319
+              ],
+              "mode": "cdn",
+              "enabled": false,
+              "cdn_url": "https://raw.githubusercontent.com/hahahaahhahaahhahahahha/xoxo-config/refs/heads/main/c25.ogg"
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "name": "Honey Badger sound (choose one)",
+          "expanded": false,
+          "children": [
+            {
+              "name": "Custom Honey Badger",
+              "replace_ids": [
+                14057273065,
+                16075159878
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://github.com/762x39z/gun-sound-phantom-forces/raw/refs/heads/main/honey%20badger.ogg"
+            },
+            {
+              "name": "Salty Weasel",
+              "replace_ids": [
+                14057273065
+              ],
+              "mode": "cdn",
+              "enabled": false,
+              "cdn_url": "https://github.com/762x39z/gun-sound-phantom-forces/raw/refs/heads/main/salty%20weasel.ogg"
+            },
+            {
+              "name": "Honey Badger -> PDW (Ghost K7)",
+              "replace_ids": [
+                14057273065
+              ],
+              "mode": "cdn",
+              "enabled": false,
+              "cdn_url": "https://github.com/qrhrqiohj/Fleasion-Asset-Dump/blob/main/Sounds/Ghost%20-%20K7.ogg?raw=true"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "name": "Hit & Kill Effects",
+      "expanded": false,
+      "children": [
+        {
+          "type": "group",
+          "name": "Hitsounds (choose one)",
+          "expanded": false,
+          "children": [
+            {
+              "name": "Osu hitsound",
+              "replace_ids": [
+                287062939
+              ],
+              "mode": "id",
+              "enabled": true,
+              "with_id": 7147954330
+            },
+            {
+              "name": "PvZ hitsound",
+              "replace_ids": [
+                287062939
+              ],
+              "mode": "id",
+              "enabled": false,
+              "with_id": 100678470277634
+            },
+            {
+              "name": "Apple hitsound",
+              "replace_ids": [
+                287062939
+              ],
+              "mode": "cdn",
+              "enabled": false,
+              "cdn_url": "https://github.com/762x39z/gun-sound-phantom-forces/raw/refs/heads/main/Apple%20Hitsound.mp3"
+            },
+            {
+              "name": "Deeppop hitsound",
+              "replace_ids": [
+                287062939
+              ],
+              "mode": "cdn",
+              "enabled": false,
+              "cdn_url": "https://github.com/762x39z/gun-sound-phantom-forces/raw/refs/heads/main/Deeppop%20Hitsound.ogg"
+            },
+            {
+              "name": "Bell hitsound",
+              "replace_ids": [
+                287062939
+              ],
+              "mode": "cdn",
+              "enabled": false,
+              "cdn_url": "https://github.com/762x39z/gun-sound-phantom-forces/raw/refs/heads/main/Bell2.ogg"
+            },
+            {
+              "name": "C7A2 hitsound (Abyssal)",
+              "replace_ids": [
+                287062939
+              ],
+              "mode": "cdn",
+              "enabled": false,
+              "cdn_url": "https://raw.githubusercontent.com/hahahaahhahaahhahahahha/xoxo-config/refs/heads/main/c7a2.ogg"
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "name": "Killsounds (choose one)",
+          "expanded": false,
+          "children": [
+            {
+              "name": "Custom killsound",
+              "replace_ids": [
+                898398768,
+                898398785,
+                898398795,
+                898398809,
+                898398817,
+                898398837
+              ],
+              "mode": "id",
+              "enabled": true,
+              "with_id": 18762156944
+            },
+            {
+              "name": "MW19 killsound",
+              "replace_ids": [
+                898398768,
+                898398730,
+                898398743
+              ],
+              "mode": "id",
+              "enabled": false,
+              "with_id": 18874788005
+            },
+            {
+              "name": "PvZ killsound",
+              "replace_ids": [
+                898398768,
+                898398730,
+                898398743
+              ],
+              "mode": "id",
+              "enabled": false,
+              "with_id": 100678470277634
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "name": "Hitmarkers (choose one)",
+          "expanded": false,
+          "children": [
+            {
+              "name": "Pink hitmarker",
+              "replace_ids": [
+                91589255843429
+              ],
+              "mode": "id",
+              "enabled": true,
+              "with_id": 18507209455
+            },
+            {
+              "name": "Old pink hitmarker",
+              "replace_ids": [
+                91589255843429
+              ],
+              "mode": "id",
+              "enabled": false,
+              "with_id": 15120909603
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "name": "Player Appearance",
+      "expanded": false,
+      "children": [
+        {
+          "type": "group",
+          "name": "Left arm",
+          "expanded": false,
+          "children": [
+            {
+              "name": "Remove left arm",
+              "replace_ids": [
+                110770977399083,
+                97227571258312,
+                113984862329608,
+                87609398036047,
+                81315314410608,
+                87931377896090,
+                135951047174912,
+                117817582853198,
+                108016769059044,
+                95195898102733,
+                95189694288960,
+                106591579144429,
+                11663919259887,
+                116639919259887,
+                110858584893851,
+                124584494443746,
+                77077880424722,
+                108301009265498,
+                83033169369113,
+                111525819308010
+              ],
+              "mode": "id",
+              "enabled": true
+            },
+            {
+              "name": "Skinny left arm",
+              "replace_ids": [
+                110770977399083,
+                97227571258312,
+                113984862329608,
+                87609398036047,
+                81315314410608,
+                87931377896090,
+                135951047174912,
+                117817582853198,
+                108016769059044,
+                95195898102733,
+                95189694288960,
+                106591579144429,
+                11663919259887,
+                110858584893851,
+                124584494443746,
+                77077880424722,
+                108301009265498,
+                83033169369113,
+                111525819308010
+              ],
+              "mode": "cdn",
+              "enabled": false,
+              "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/player/left-arm-skinny.obj"
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "name": "Right arm",
+          "expanded": false,
+          "children": [
+            {
+              "name": "Remove right arm",
+              "replace_ids": [
+                124601434644304,
+                134502110888591,
+                126061859441384,
+                131346006514353,
+                78459158577279,
+                108301009265498,
+                108128334741270,
+                140242362964055
+              ],
+              "mode": "id",
+              "enabled": false
+            },
+            {
+              "name": "Skinny right arm",
+              "replace_ids": [
+                124601434644304,
+                134502110888591,
+                126061859441384,
+                131346006514353,
+                78459158577279,
+                108301009265498,
+                108128334741270,
+                140242362964055
+              ],
+              "mode": "cdn",
+              "enabled": false,
+              "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/player/right-arm-skinny.obj"
+            },
+            {
+              "name": "Textured right sleeve",
+              "replace_ids": [
+                108128334741270
+              ],
+              "mode": "cdn",
+              "enabled": false,
+              "cdn_url": "https://raw.githubusercontent.com/MuddyGiraffe347/fleasion-assests/refs/heads/main/rightsleeve.obj"
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "name": "Gloves & sleeves",
+          "expanded": false,
+          "children": [
+            {
+              "name": "Remove gloves (left)",
+              "replace_ids": [
+                106591579144429,
+                116639919259887,
+                110858584893851,
+                124584494443746,
+                77077880424722,
+                108301009265498
+              ],
+              "mode": "id",
+              "enabled": false
+            },
+            {
+              "name": "Remove gloves (right)",
+              "replace_ids": [
+                124601434644304,
+                134502110888591,
+                126061859441384,
+                131346006514353,
+                78459158577279,
+                108301009265498
+              ],
+              "mode": "id",
+              "enabled": false
+            },
+            {
+              "name": "White sleeves",
+              "replace_ids": [
+                2163189692
+              ],
+              "mode": "id",
+              "enabled": false,
+              "with_id": 18570513676
+            },
+            {
+              "name": "Sleeve (Roblox ID)",
+              "replace_ids": [
+                2163189692
+              ],
+              "mode": "id",
+              "enabled": false,
+              "with_id": 18607248104
+            },
+            {
+              "name": "Remove glove textures",
+              "replace_ids": [
+                110858584893851,
+                134502110888591
+              ],
+              "mode": "id",
+              "enabled": false
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "name": "Armor & accessories",
+          "expanded": false,
+          "children": [
+            {
+              "name": "Armor / uniform",
+              "replace_ids": [
+                138078747498324,
+                77613479849737,
+                73306497288958,
+                130888355860552,
+                139724443540466,
+                140401723121688,
+                138556348450698,
+                109424816769126
+              ],
+              "mode": "id",
+              "enabled": false
+            },
+            {
+              "name": "Remove watch",
+              "replace_ids": [
+                97227571258312,
+                113984862329608,
+                87609398036047,
+                81315314410608,
+                87931377896090,
+                135951047174912,
+                117817582853198,
+                108016769059044,
+                95195898102733,
+                95189694288960
+              ],
+              "mode": "id",
+              "enabled": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "name": "Skyboxes",
+      "expanded": false,
+      "children": [
+        {
+          "type": "group",
+          "name": "Brokensky skybox",
+          "expanded": false,
+          "children": [
+            {
+              "name": "Back",
+              "replace_ids": [
+                5099350829,
+                151165214,
+                323494035,
+                159005370,
+                591058823,
+                600830446,
+                6444884337,
+                144933338,
+                9544505500,
+                153695414,
+                150335574,
+                2673271663,
+                15063412549,
+                91458024,
+                4495864450
+              ],
+              "mode": "id",
+              "enabled": false,
+              "with_id": 83821006134263
+            },
+            {
+              "name": "Down",
+              "replace_ids": [
+                5099350794,
+                151165197,
+                323494368,
+                858422412,
+                591059876,
+                600831635,
+                6444884785,
+                144931530,
+                9544547905,
+                153695352,
+                150335585,
+                2673271148,
+                15063341496,
+                91457980,
+                4495864887
+              ],
+              "mode": "id",
+              "enabled": false,
+              "with_id": 113389903773009
+            },
+            {
+              "name": "Front",
+              "replace_ids": [
+                5099350829,
+                151165224,
+                9070055745,
+                159005370,
+                591058104,
+                600832720,
+                6444884337,
+                144933262,
+                9544504852,
+                153695452,
+                150335628,
+                2673271285,
+                15063442046,
+                91458024,
+                4495865458
+              ],
+              "mode": "id",
+              "enabled": false,
+              "with_id": 116882579953487
+            },
+            {
+              "name": "Left",
+              "replace_ids": [
+                5099350829,
+                151165191,
+                9070056786,
+                159005370,
+                591057861,
+                600886090,
+                6444884337,
+                144933244,
+                9544547694,
+                153695320,
+                2673270998,
+                15063367382,
+                91458024,
+                4495866035,
+                150335620
+              ],
+              "mode": "id",
+              "enabled": false,
+              "with_id": 113519398916814
+            },
+            {
+              "name": "Right",
+              "replace_ids": [
+                5099350829,
+                151165206,
+                323494067,
+                159005370,
+                591057625,
+                600833862,
+                6444884337,
+                144933299,
+                9544547542,
+                153695383,
+                150335610,
+                2673271813,
+                15063435355,
+                91458024,
+                4495866584
+              ],
+              "mode": "id",
+              "enabled": false,
+              "with_id": 83022229382808
+            },
+            {
+              "name": "Up",
+              "replace_ids": [
+                5099350793,
+                151165227,
+                323493360,
+                159006363,
+                591059642,
+                600835177,
+                6412503613,
+                144931564,
+                9544547398,
+                153695471,
+                150335642,
+                2673271464,
+                15063353447,
+                91458002,
+                4495867486
+              ],
+              "mode": "id",
+              "enabled": false,
+              "with_id": 118990588226511
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "name": "Abyssal skybox (MADESUMNOISE)",
+          "expanded": false,
+          "children": [
+            {
+              "name": "Back",
+              "replace_ids": [
+                5099350829,
+                151165214,
+                323494035,
+                159005370,
+                591058823,
+                600830446,
+                6444884337,
+                144933338,
+                9544505500,
+                153695414,
+                150335574,
+                2673271663,
+                15063412549,
+                91458024,
+                4495864450
+              ],
+              "mode": "cdn",
+              "enabled": false,
+              "cdn_url": "https://raw.githubusercontent.com/hahahaahhahaahhahahahha/xoxo-config/refs/heads/main/sky%20back.png"
+            },
+            {
+              "name": "Down",
+              "replace_ids": [
+                5099350794,
+                151165197,
+                323494368,
+                858422412,
+                591059876,
+                600831635,
+                6444884785,
+                144931530,
+                9544547905,
+                153695352,
+                150335585,
+                2673271148,
+                15063341496,
+                91457980,
+                4495864887
+              ],
+              "mode": "cdn",
+              "enabled": false,
+              "cdn_url": "https://raw.githubusercontent.com/hahahaahhahaahhahahahha/xoxo-config/refs/heads/main/sky%20down.png"
+            },
+            {
+              "name": "Front",
+              "replace_ids": [
+                5099350829,
+                151165224,
+                9070055745,
+                159005370,
+                591058104,
+                600832720,
+                6444884337,
+                144933262,
+                9544504852,
+                153695452,
+                150335628,
+                2673271285,
+                15063442046,
+                91458024,
+                4495865458
+              ],
+              "mode": "cdn",
+              "enabled": false,
+              "cdn_url": "https://raw.githubusercontent.com/hahahaahhahaahhahahahha/xoxo-config/refs/heads/main/sky%20front.png"
+            },
+            {
+              "name": "Left",
+              "replace_ids": [
+                5099350829,
+                151165191,
+                9070056786,
+                159005370,
+                591057861,
+                600886090,
+                6444884337,
+                144933244,
+                9544547694,
+                153695320,
+                2673270998,
+                15063367382,
+                91458024,
+                4495866035,
+                150335620
+              ],
+              "mode": "cdn",
+              "enabled": false,
+              "cdn_url": "https://raw.githubusercontent.com/hahahaahhahaahhahahahha/xoxo-config/refs/heads/main/sky%20left.png"
+            },
+            {
+              "name": "Right",
+              "replace_ids": [
+                5099350829,
+                151165206,
+                323494067,
+                159005370,
+                591057625,
+                600833862,
+                6444884337,
+                144933299,
+                9544547542,
+                153695383,
+                150335610,
+                2673271813,
+                15063435355,
+                91458024,
+                4495866584
+              ],
+              "mode": "cdn",
+              "enabled": false,
+              "cdn_url": "https://raw.githubusercontent.com/hahahaahhahaahhahahahha/xoxo-config/refs/heads/main/sky%20right.png"
+            },
+            {
+              "name": "Up",
+              "replace_ids": [
+                5099350793,
+                151165227,
+                323493360,
+                159006363,
+                591059642,
+                600835177,
+                6412503613,
+                144931564,
+                9544547398,
+                153695471,
+                150335642,
+                2673271464,
+                15063353447,
+                91458002,
+                4495867486
+              ],
+              "mode": "cdn",
+              "enabled": false,
+              "cdn_url": "https://raw.githubusercontent.com/hahahaahhahaahhahahahha/xoxo-config/refs/heads/main/sky%20up.png"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "name": "Textures & Misc",
+      "expanded": false,
+      "children": [
+        {
+          "type": "group",
+          "name": "Textures",
+          "expanded": false,
+          "children": [
+            {
+              "name": "Remove all textures",
+              "replace_ids": [
+                "TexturePack"
+              ],
+              "mode": "id",
+              "enabled": true
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "name": "UI / icons",
+          "expanded": false,
+          "children": [
+            {
+              "name": "Grenade icon - Green",
+              "replace_ids": [
+                319079187
+              ],
+              "mode": "id",
+              "enabled": true,
+              "with_id": 85012617711318
+            },
+            {
+              "name": "Grenade icon - Red",
+              "replace_ids": [
+                319082682
+              ],
+              "mode": "id",
+              "enabled": true,
+              "with_id": 101346976823969
+            },
+            {
+              "name": "Remove low health blood screen",
+              "replace_ids": [
+                34854607
+              ],
+              "mode": "id",
+              "enabled": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

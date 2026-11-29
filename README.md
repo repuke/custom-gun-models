@@ -1,15 +1,21 @@
-# Custom Gun Models
+# Custom Gun Models & Fleasion Mega Config
 
-Public model assets for the **Custom Gun Models** Fleasion config.
+Public assets and configs for Fleasion.
 
-## Usage
+## Mega Config
 
-1. Download [`custom-gun-models.json`](https://raw.githubusercontent.com/repuke/custom-gun-models/main/custom-gun-models.json).
-2. Put it in your Fleasion configs folder (`%LOCALAPPDATA%\FleasionNT\configs`).
-3. Select the config in Fleasion and enable the gun replacements you want.
+A single organized config combining custom gun models, sights, weapon sounds, hit/kill effects, player cosmetics, skyboxes, and texture/misc options.
 
-Every model is downloaded from this repo's `models/` folder, so no local files are needed.
+**Download:** [`MEGA-CONFIG.json`](https://raw.githubusercontent.com/repuke/custom-gun-models/main/MEGA-CONFIG.json)
+
+Put it in `%LOCALAPPDATA%\FleasionNT\configs` and select it in Fleasion.
+
+## Custom Gun Models
+
+Public model assets for the Custom Gun Models config. Every model is downloaded from this repo's `models/` folder, so no local files are needed.
+
+**Download:** [`custom-gun-models.json`](https://raw.githubusercontent.com/repuke/custom-gun-models/main/custom-gun-models.json)
 
 ## Credits
 
-Model assets belong to their original creators. This repo only mirrors the files used by the config so the config works for everyone.
+Model and sound assets belong to their original creators. This repo only mirrors the files used by these configs so they work for everyone.
