@@ -3,7 +3,7 @@
     {
       "type": "group",
       "name": "Weapon Models",
-      "expanded": true,
+      "expanded": false,
       "children": [
         {
           "type": "group",
