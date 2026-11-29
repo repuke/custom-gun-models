@@ -8,7 +8,11 @@ A single organized config combining custom gun models, sights, weapon sounds, hi
 
 **Download:** [`MEGA-CONFIG.json`](https://raw.githubusercontent.com/repuke/custom-gun-models/main/MEGA-CONFIG.json)
 
-Put it in `%LOCALAPPDATA%\FleasionNT\configs` and select it in Fleasion.
+Put it in `%LOCALAPPDATA%\FleasionNT\configs` and select it in Fleasion. Disable the old configs so only the mega config is active.
+
+Categories: Weapon Models, Sights & Optics, Weapon Sounds, Hit & Kill Effects, Player Appearance, Skyboxes, Textures & Misc.
+
+For groups marked **choose one**, enable one option and leave the others off. The default setup already picks one option per slot.
 
 ## Custom Gun Models
 
