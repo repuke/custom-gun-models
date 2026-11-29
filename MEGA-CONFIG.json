@@ -579,6 +579,127 @@
             },
             {
               "type": "group",
+              "name": "C25 Railgun",
+              "expanded": false,
+              "children": [
+                {
+                  "name": "Remove all C25 model",
+                  "replace_ids": [
+                    11195518249,
+                    74172440579943,
+                    74256036366526,
+                    74337045477328,
+                    74859383615019,
+                    77299583231397,
+                    79051336818329,
+                    79410003917755,
+                    79959724452915,
+                    81650368359868,
+                    83550137677694,
+                    85007247332350,
+                    88263411385057,
+                    89319670372547,
+                    89725220876836,
+                    90532659348894,
+                    92030168264130,
+                    92538403676558,
+                    93015944840377,
+                    93087821167040,
+                    93527549943154,
+                    98513896091363,
+                    101934422517203,
+                    102980128607161,
+                    105602413660926,
+                    105917475284496,
+                    107142411132121,
+                    107657798873068,
+                    109516165380965,
+                    112443554104332,
+                    114216866863385,
+                    115197242650320,
+                    121636200069475,
+                    122978762432647,
+                    129439155229301,
+                    131703851299727,
+                    133264936956535,
+                    133544668803572,
+                    134425611125230,
+                    134926645532534,
+                    135212945378704,
+                    135592572631862,
+                    135671105957863,
+                    136366939158881,
+                    139064417235332,
+                    139340787867627,
+                    133677352806453,
+                    3182689627122790,
+                    110752351185487,
+                    70572000615025,
+                    136937482417392,
+                    94049414565869,
+                    93256391161382,
+                    119186075344470,
+                    121650917430050,
+                    95998685460289,
+                    86418872870577,
+                    98176923302829,
+                    113711863650473,
+                    108002063862588,
+                    134896238086931,
+                    82689627122790,
+                    93392368175767,
+                    120190097660161
+                  ],
+                  "mode": "id",
+                  "enabled": true
+                },
+                {
+                  "name": "Railgun body",
+                  "replace_ids": [
+                    133677352806453
+                  ],
+                  "mode": "cdn",
+                  "enabled": true,
+                  "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/c25/railgun.obj"
+                }
+              ]
+            },
+            {
+              "type": "group",
+              "name": "C25 Custom (AK barrel)",
+              "expanded": false,
+              "children": [
+                {
+                  "name": "Grip (hosted fallback)",
+                  "replace_ids": [
+                    110752351185487
+                  ],
+                  "mode": "cdn",
+                  "enabled": false,
+                  "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/dragon-c25/grip.obj"
+                },
+                {
+                  "name": "Stock (hosted fallback)",
+                  "replace_ids": [
+                    81650368359868
+                  ],
+                  "mode": "cdn",
+                  "enabled": false,
+                  "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/dragon-c25/stock.obj"
+                },
+                {
+                  "name": "Barrel (new)",
+                  "replace_ids": [
+                    93015944840377
+                  ],
+                  "mode": "cdn",
+                  "enabled": false,
+                  "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/c25/custom-barrel.obj"
+                }
+              ]
+            },
+            {
+              "type": "group",
               "name": "C25 Dragon",
               "expanded": false,
               "children": [
@@ -642,7 +763,7 @@
                     121650917430050
                   ],
                   "mode": "id",
-                  "enabled": true
+                  "enabled": false
                 },
                 {
                   "name": "Grip",
@@ -650,7 +771,7 @@
                     110752351185487
                   ],
                   "mode": "cdn",
-                  "enabled": true,
+                  "enabled": false,
                   "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/dragon-c25/grip.obj"
                 },
                 {
@@ -659,7 +780,7 @@
                     93015944840377
                   ],
                   "mode": "cdn",
-                  "enabled": true,
+                  "enabled": false,
                   "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/dragon-c25/handguard.obj"
                 },
                 {
@@ -668,7 +789,7 @@
                     95998685460289
                   ],
                   "mode": "cdn",
-                  "enabled": true,
+                  "enabled": false,
                   "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/dragon-c25/magazine.obj"
                 },
                 {
@@ -677,7 +798,7 @@
                     81650368359868
                   ],
                   "mode": "cdn",
-                  "enabled": true,
+                  "enabled": false,
                   "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/dragon-c25/stock.obj"
                 },
                 {
@@ -686,7 +807,7 @@
                     101934422517203
                   ],
                   "mode": "cdn",
-                  "enabled": true,
+                  "enabled": false,
                   "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/dragon-c25/upper.obj"
                 }
               ]
@@ -1210,6 +1331,24 @@
               "mode": "id",
               "enabled": false,
               "with_id": 18912724882
+            },
+            {
+              "name": "Eris OLED",
+              "replace_ids": [
+                90184737982230
+              ],
+              "mode": "cdn",
+              "enabled": false,
+              "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/sights/eris-oled.obj"
+            },
+            {
+              "name": "Kousaku red dot reticle",
+              "replace_ids": [
+                79200171117060
+              ],
+              "mode": "cdn",
+              "enabled": false,
+              "cdn_url": "https://github.com/qrhrqiohj/Fleasion-Asset-Dump/blob/main/Optics/red_dot_small.png?raw=true"
             }
           ]
         },
@@ -1251,7 +1390,8 @@
               "replace_ids": [
                 134865285262497,
                 7605603475,
-                7605604580
+                7605604580,
+                109566159847738
               ],
               "mode": "id",
               "enabled": true
@@ -1737,6 +1877,73 @@
       "children": [
         {
           "type": "group",
+          "name": "Skeleton arms (762x39z)",
+          "expanded": false,
+          "children": [
+            {
+              "name": "Skeleton left arm",
+              "replace_ids": [
+                83033169369113
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://github.com/762x39z/gun-sound-phantom-forces/raw/refs/heads/main/skeleton%20hand%20gauche.obj"
+            },
+            {
+              "name": "Skeleton right arm",
+              "replace_ids": [
+                108128334741270
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://github.com/762x39z/gun-sound-phantom-forces/raw/refs/heads/main/skeleton%20hand%20right.obj"
+            },
+            {
+              "name": "Remove arms",
+              "replace_ids": [
+                110770977399083,
+                97227571258312,
+                113984862329608,
+                87609398036047,
+                81315314410608,
+                87931377896090,
+                135951047174912,
+                117817582853198,
+                108016769059044,
+                95195898102733,
+                95189694288960,
+                106591579144429,
+                116639919259887,
+                110858584893851,
+                124584494443746,
+                77077880424722,
+                108301009265498,
+                83033169369113,
+                111525819308010,
+                124601434644304,
+                134502110888591,
+                126061859441384,
+                131346006514353,
+                78459158577279,
+                108128334741270,
+                140242362964055
+              ],
+              "mode": "id",
+              "enabled": true
+            },
+            {
+              "name": "Sleeves black",
+              "replace_ids": [
+                2163189692
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://github.com/qrhrqiohj/Fleasion-Asset-Dump/blob/main/Colors/Black.png?raw=true"
+            }
+          ]
+        },
+        {
+          "type": "group",
           "name": "Left arm (choose one)",
           "expanded": false,
           "children": [
@@ -1765,7 +1972,7 @@
                 111525819308010
               ],
               "mode": "id",
-              "enabled": true
+              "enabled": false
             },
             {
               "name": "Skinny left arm",
@@ -1793,15 +2000,6 @@
               "mode": "cdn",
               "enabled": false,
               "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/player/left-arm-skinny.obj"
-            },
-            {
-              "name": "Skeleton left arm",
-              "replace_ids": [
-                83033169369113
-              ],
-              "mode": "cdn",
-              "enabled": false,
-              "cdn_url": "https://github.com/762x39z/gun-sound-phantom-forces/raw/refs/heads/main/skeleton%20hand%20gauche.obj"
             }
           ]
         },
@@ -1823,7 +2021,7 @@
                 140242362964055
               ],
               "mode": "id",
-              "enabled": true
+              "enabled": false
             },
             {
               "name": "Skinny right arm",
@@ -1849,15 +2047,6 @@
               "mode": "cdn",
               "enabled": false,
               "cdn_url": "https://raw.githubusercontent.com/MuddyGiraffe347/fleasion-assests/refs/heads/main/rightsleeve.obj"
-            },
-            {
-              "name": "Skeleton right arm",
-              "replace_ids": [
-                108128334741270
-              ],
-              "mode": "cdn",
-              "enabled": false,
-              "cdn_url": "https://github.com/762x39z/gun-sound-phantom-forces/raw/refs/heads/main/skeleton%20hand%20right.obj"
             }
           ]
         },
@@ -1877,7 +2066,7 @@
                 108301009265498
               ],
               "mode": "id",
-              "enabled": true
+              "enabled": false
             },
             {
               "name": "Remove gloves (right)",
@@ -1890,7 +2079,7 @@
                 108301009265498
               ],
               "mode": "id",
-              "enabled": true
+              "enabled": false
             },
             {
               "name": "White sleeves",
@@ -1925,8 +2114,17 @@
                 2163189692
               ],
               "mode": "cdn",
-              "enabled": true,
+              "enabled": false,
               "cdn_url": "https://github.com/qrhrqiohj/Fleasion-Asset-Dump/blob/main/Colors/Black.png?raw=true"
+            },
+            {
+              "name": "Sleeve Roses",
+              "replace_ids": [
+                2163189692
+              ],
+              "mode": "id",
+              "enabled": false,
+              "with_id": 18607297833
             }
           ]
         },
@@ -1978,6 +2176,97 @@
       "children": [
         {
           "type": "group",
+          "name": "Night skybox (petya)",
+          "expanded": false,
+          "children": [
+            {
+              "name": "Night back",
+              "replace_ids": [
+                2108482005,
+                14147881792,
+                135908632589654,
+                84214501374682,
+                10196550937,
+                12261809766
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/skyboxes/night/back.png"
+            },
+            {
+              "name": "Night down",
+              "replace_ids": [
+                2108545280,
+                10196550667,
+                14147882149,
+                103020541883227,
+                89972436184102,
+                12261813110
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/skyboxes/night/down.png"
+            },
+            {
+              "name": "Night front",
+              "replace_ids": [
+                14147882761,
+                12261809766,
+                135908632589654,
+                84214501374682,
+                10196550367,
+                2108482231
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/skyboxes/night/front.png"
+            },
+            {
+              "name": "Night left",
+              "replace_ids": [
+                14147883091,
+                135908632589654,
+                84214501374682,
+                2108482395,
+                12261809766,
+                10196550128
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/skyboxes/night/left.png"
+            },
+            {
+              "name": "Night right",
+              "replace_ids": [
+                14147882405,
+                135908632589654,
+                84214501374682,
+                2108482542,
+                12261809766,
+                10196549902
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/skyboxes/night/right.png"
+            },
+            {
+              "name": "Night up",
+              "replace_ids": [
+                14147881297,
+                72960281658487,
+                92138082970751,
+                2108482676,
+                10196567794,
+                12261813678
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/skyboxes/night/up.png"
+            }
+          ]
+        },
+        {
+          "type": "group",
           "name": "Brokensky skybox",
           "expanded": false,
           "children": [
@@ -1992,7 +2281,7 @@
                 12261809766
               ],
               "mode": "id",
-              "enabled": true,
+              "enabled": false,
               "with_id": 83821006134263
             },
             {
@@ -2006,7 +2295,7 @@
                 12261813110
               ],
               "mode": "id",
-              "enabled": true,
+              "enabled": false,
               "with_id": 113389903773009
             },
             {
@@ -2020,7 +2309,7 @@
                 2108482231
               ],
               "mode": "id",
-              "enabled": true,
+              "enabled": false,
               "with_id": 116882579953487
             },
             {
@@ -2034,7 +2323,7 @@
                 10196550128
               ],
               "mode": "id",
-              "enabled": true,
+              "enabled": false,
               "with_id": 113519398916814
             },
             {
@@ -2048,7 +2337,7 @@
                 10196549902
               ],
               "mode": "id",
-              "enabled": true,
+              "enabled": false,
               "with_id": 83022229382808
             },
             {
@@ -2062,7 +2351,7 @@
                 12261813678
               ],
               "mode": "id",
-              "enabled": true,
+              "enabled": false,
               "with_id": 118990588226511
             }
           ]
@@ -2204,6 +2493,65 @@
               ],
               "mode": "id",
               "enabled": true
+            },
+            {
+              "name": "Remove smoke",
+              "replace_ids": [
+                213222519
+              ],
+              "mode": "id",
+              "enabled": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "name": "Meme & Extras",
+      "expanded": false,
+      "children": [
+        {
+          "type": "group",
+          "name": "Yahu (Netanyahu)",
+          "expanded": false,
+          "children": [
+            {
+              "name": "Yahu model",
+              "replace_ids": [
+                110699405244834
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/yahu/yahu.obj"
+            },
+            {
+              "name": "Yahu texture",
+              "replace_ids": [
+                9320480184
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/yahu/yahu-texture.png"
+            },
+            {
+              "name": "Sparks",
+              "replace_ids": [
+                4911290852,
+                311395391
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/yahu/israel-flag.png"
+            },
+            {
+              "name": "Lighter fire",
+              "replace_ids": [
+                6892212425
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/yahu/israel-flag.png"
             }
           ]
         }

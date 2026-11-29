@@ -14,7 +14,7 @@ Categories: Weapon Models, Sights & Optics, Weapon Sounds, Hit & Kill Effects, P
 
 For groups marked **choose one**, enable one option and leave the others off. The default setup already picks one option per slot.
 
-**v2 fixes:** current Coyote sight IDs, skybox IDs updated to the current Rivals per-map sets (Brokensky replacement is active; a remove-skybox option is included), black sleeve removal, and optional 762x39z skeleton arms + Honey Badger model.
+**v3 additions:** C25 Railgun (with remove-all-C25), new C25 barrel option, skeleton arms, Night skybox, Yahu meme assets, plus optional Eris OLED sight, Kousaku reticle, and no-smoke.
 
 After enabling removal or skybox options, rejoin the game so already-loaded assets are requested again.
 
