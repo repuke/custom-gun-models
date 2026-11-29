@@ -14,6 +14,10 @@ Categories: Weapon Models, Sights & Optics, Weapon Sounds, Hit & Kill Effects, P
 
 For groups marked **choose one**, enable one option and leave the others off. The default setup already picks one option per slot.
 
+**v2 fixes:** current Coyote sight IDs, working skybox removal (replaces the broken Abyssal PNG set), black sleeve removal, and optional 762x39z skeleton arms + Honey Badger model.
+
+After enabling removal or skybox options, rejoin the game so already-loaded assets are requested again.
+
 ## Custom Gun Models
 
 Public model assets for the Custom Gun Models config. Every model is downloaded from this repo's `models/` folder, so no local files are needed.
