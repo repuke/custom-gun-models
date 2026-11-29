@@ -1314,7 +1314,7 @@
     {
       "type": "group",
       "name": "Sights & Optics",
-      "expanded": true,
+      "expanded": false,
       "children": [
         {
           "type": "group",
@@ -2141,69 +2141,6 @@
               "mode": "id",
               "enabled": false,
               "with_id": 18607297833
-            },
-            {
-              "type": "group",
-              "name": "Textures & Misc",
-              "expanded": false,
-              "children": [
-                {
-                  "type": "group",
-                  "name": "Textures",
-                  "expanded": true,
-                  "children": [
-                    {
-                      "name": "Remove all textures",
-                      "replace_ids": [
-                        "TexturePack"
-                      ],
-                      "mode": "id",
-                      "enabled": true
-                    }
-                  ]
-                },
-                {
-                  "type": "group",
-                  "name": "UI / icons",
-                  "expanded": true,
-                  "children": [
-                    {
-                      "name": "Grenade icon - Green",
-                      "replace_ids": [
-                        319079187
-                      ],
-                      "mode": "id",
-                      "enabled": true,
-                      "with_id": 85012617711318
-                    },
-                    {
-                      "name": "Grenade icon - Red",
-                      "replace_ids": [
-                        319082682
-                      ],
-                      "mode": "id",
-                      "enabled": true,
-                      "with_id": 101346976823969
-                    },
-                    {
-                      "name": "Remove low health blood screen",
-                      "replace_ids": [
-                        34854607
-                      ],
-                      "mode": "id",
-                      "enabled": true
-                    },
-                    {
-                      "name": "Remove smoke",
-                      "replace_ids": [
-                        213222519
-                      ],
-                      "mode": "id",
-                      "enabled": false
-                    }
-                  ]
-                }
-              ]
             }
           ]
         },
@@ -2799,6 +2736,69 @@
                 2108482676,
                 10196567794,
                 12261813678
+              ],
+              "mode": "id",
+              "enabled": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "name": "Textures & Misc",
+      "expanded": false,
+      "children": [
+        {
+          "type": "group",
+          "name": "Textures",
+          "expanded": true,
+          "children": [
+            {
+              "name": "Remove all textures",
+              "replace_ids": [
+                "TexturePack"
+              ],
+              "mode": "id",
+              "enabled": true
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "name": "UI / icons",
+          "expanded": true,
+          "children": [
+            {
+              "name": "Grenade icon - Green",
+              "replace_ids": [
+                319079187
+              ],
+              "mode": "id",
+              "enabled": true,
+              "with_id": 85012617711318
+            },
+            {
+              "name": "Grenade icon - Red",
+              "replace_ids": [
+                319082682
+              ],
+              "mode": "id",
+              "enabled": true,
+              "with_id": 101346976823969
+            },
+            {
+              "name": "Remove low health blood screen",
+              "replace_ids": [
+                34854607
+              ],
+              "mode": "id",
+              "enabled": true
+            },
+            {
+              "name": "Remove smoke",
+              "replace_ids": [
+                213222519
               ],
               "mode": "id",
               "enabled": false
