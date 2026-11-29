@@ -924,6 +924,172 @@
                   "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/spear-lt/vines-barrel.obj"
                 }
               ]
+            },
+            {
+              "type": "group",
+              "name": "Honey Badger (762x39z)",
+              "expanded": false,
+              "children": [
+                {
+                  "name": "honey remove",
+                  "replace_ids": [
+                    107838318182820,
+                    98148862596157,
+                    90011634103991,
+                    136957288063365,
+                    115145997642281,
+                    124067277274370,
+                    133713967721041,
+                    75524102077717,
+                    87513132739796,
+                    88758722141929,
+                    136186933224959,
+                    125710869813931,
+                    107203029826221,
+                    86885653078527,
+                    77393036202975,
+                    88607662319290,
+                    82432898126806,
+                    105331471529388,
+                    98910544613270,
+                    140422703596878,
+                    84515971468405,
+                    87587402987047,
+                    93334531646700,
+                    74985497868400,
+                    99039015078478,
+                    75754774191566,
+                    140155115651687,
+                    130047661165778,
+                    107953495205667,
+                    88984279433002,
+                    136014776688657,
+                    74792008438911,
+                    95311412842214,
+                    121603304557080,
+                    107998102545964,
+                    87187351045111,
+                    83280450351950,
+                    74702488347019,
+                    101667207324037,
+                    78637076008997,
+                    102261767462602,
+                    101321165671692,
+                    122536701926993,
+                    79503126702585,
+                    85021368690726,
+                    138722429580802,
+                    121851177875187,
+                    106691776457786,
+                    95580150500326,
+                    134871231988214,
+                    137151832239784,
+                    124033330116281,
+                    130891862841753,
+                    120644980783923,
+                    130983657670974,
+                    99147012118797,
+                    127973617467787,
+                    86705474960498,
+                    102434622776292,
+                    131906947077123,
+                    124004436950904,
+                    95904876308594,
+                    122625030937950,
+                    102133072442073,
+                    122868303956002,
+                    89985351275674,
+                    79314243192515,
+                    79228048635363,
+                    95229345205978,
+                    128959945897687,
+                    138729151522311
+                  ],
+                  "mode": "id",
+                  "enabled": false
+                },
+                {
+                  "name": "muzzle",
+                  "replace_ids": [
+                    140422703596878
+                  ],
+                  "mode": "cdn",
+                  "enabled": false,
+                  "cdn_url": "https://github.com/762x39z/gun-sound-phantom-forces/raw/refs/heads/main/bouche.obj"
+                },
+                {
+                  "name": "barrel",
+                  "replace_ids": [
+                    140155115651687
+                  ],
+                  "mode": "cdn",
+                  "enabled": false,
+                  "cdn_url": "https://github.com/762x39z/gun-sound-phantom-forces/raw/refs/heads/main/canon.obj"
+                },
+                {
+                  "name": "around the barrel",
+                  "replace_ids": [
+                    98910544613270
+                  ],
+                  "mode": "cdn",
+                  "enabled": false,
+                  "cdn_url": "https://github.com/762x39z/gun-sound-phantom-forces/raw/refs/heads/main/canon%20tour%20avec%20les%20trou.obj"
+                },
+                {
+                  "name": "cross upper",
+                  "replace_ids": [
+                    79228048635363
+                  ],
+                  "mode": "cdn",
+                  "enabled": false,
+                  "cdn_url": "https://github.com/762x39z/gun-sound-phantom-forces/raw/refs/heads/main/cross%20up.obj"
+                },
+                {
+                  "name": "end of cross",
+                  "replace_ids": [
+                    101321165671692
+                  ],
+                  "mode": "cdn",
+                  "enabled": false,
+                  "cdn_url": "https://github.com/762x39z/gun-sound-phantom-forces/raw/refs/heads/main/fin%20de%20la%20crosse.obj"
+                },
+                {
+                  "name": "handle",
+                  "replace_ids": [
+                    138729151522311
+                  ],
+                  "mode": "cdn",
+                  "enabled": false,
+                  "cdn_url": "https://github.com/762x39z/gun-sound-phantom-forces/raw/refs/heads/main/handle.obj"
+                },
+                {
+                  "name": "main part",
+                  "replace_ids": [
+                    106691776457786
+                  ],
+                  "mode": "cdn",
+                  "enabled": false,
+                  "cdn_url": "https://github.com/762x39z/gun-sound-phantom-forces/raw/refs/heads/main/main%20part.obj"
+                },
+                {
+                  "name": "receiver",
+                  "replace_ids": [
+                    101667207324037
+                  ],
+                  "mode": "cdn",
+                  "enabled": false,
+                  "cdn_url": "https://github.com/762x39z/gun-sound-phantom-forces/raw/refs/heads/main/receiver.obj"
+                },
+                {
+                  "name": "cros support",
+                  "replace_ids": [
+                    83280450351950
+                  ],
+                  "mode": "cdn",
+                  "enabled": false,
+                  "cdn_url": "https://github.com/762x39z/gun-sound-phantom-forces/raw/refs/heads/main/supportcrosse.obj"
+                }
+              ]
             }
           ]
         },
@@ -1015,8 +1181,8 @@
       "children": [
         {
           "type": "group",
-          "name": "Sight replacements",
-          "expanded": false,
+          "name": "Sight replacements (optional)",
+          "expanded": true,
           "children": [
             {
               "name": "EXPS3 Holo with delta reticle",
@@ -1024,7 +1190,7 @@
                 2656896185
               ],
               "mode": "id",
-              "enabled": true,
+              "enabled": false,
               "with_id": 2695037123
             },
             {
@@ -1033,7 +1199,7 @@
                 7647550977
               ],
               "mode": "id",
-              "enabled": true,
+              "enabled": false,
               "with_id": 2695037123
             },
             {
@@ -1042,7 +1208,7 @@
                 105810456108218
               ],
               "mode": "id",
-              "enabled": true,
+              "enabled": false,
               "with_id": 18912724882
             }
           ]
@@ -1067,12 +1233,15 @@
             {
               "name": "Remove Coyote sights",
               "replace_ids": [
-                84936888025039,
-                74127326161284,
-                118422812942847,
-                123073376860293,
-                112855479826151,
-                71804959139622
+                134073831106473,
+                129157989758328,
+                85758922687879,
+                111262978670862,
+                94314483471762,
+                72418436532868,
+                74837365836809,
+                76437063642501,
+                135784708048956
               ],
               "mode": "id",
               "enabled": true
@@ -1176,7 +1345,7 @@
     {
       "type": "group",
       "name": "Weapon Sounds",
-      "expanded": false,
+      "expanded": true,
       "children": [
         {
           "type": "group",
@@ -1433,7 +1602,7 @@
         {
           "type": "group",
           "name": "Hitsounds (choose one)",
-          "expanded": false,
+          "expanded": true,
           "children": [
             {
               "name": "Osu hitsound",
@@ -1494,7 +1663,7 @@
         {
           "type": "group",
           "name": "Killsounds (choose one)",
-          "expanded": false,
+          "expanded": true,
           "children": [
             {
               "name": "Custom killsound",
@@ -1537,7 +1706,7 @@
         {
           "type": "group",
           "name": "Hitmarkers (choose one)",
-          "expanded": false,
+          "expanded": true,
           "children": [
             {
               "name": "Pink hitmarker",
@@ -1564,7 +1733,7 @@
     {
       "type": "group",
       "name": "Player Appearance",
-      "expanded": false,
+      "expanded": true,
       "children": [
         {
           "type": "group",
@@ -1624,6 +1793,15 @@
               "mode": "cdn",
               "enabled": false,
               "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/player/left-arm-skinny.obj"
+            },
+            {
+              "name": "Skeleton left arm",
+              "replace_ids": [
+                83033169369113
+              ],
+              "mode": "cdn",
+              "enabled": false,
+              "cdn_url": "https://github.com/762x39z/gun-sound-phantom-forces/raw/refs/heads/main/skeleton%20hand%20gauche.obj"
             }
           ]
         },
@@ -1645,7 +1823,7 @@
                 140242362964055
               ],
               "mode": "id",
-              "enabled": false
+              "enabled": true
             },
             {
               "name": "Skinny right arm",
@@ -1671,6 +1849,15 @@
               "mode": "cdn",
               "enabled": false,
               "cdn_url": "https://raw.githubusercontent.com/MuddyGiraffe347/fleasion-assests/refs/heads/main/rightsleeve.obj"
+            },
+            {
+              "name": "Skeleton right arm",
+              "replace_ids": [
+                108128334741270
+              ],
+              "mode": "cdn",
+              "enabled": false,
+              "cdn_url": "https://github.com/762x39z/gun-sound-phantom-forces/raw/refs/heads/main/skeleton%20hand%20right.obj"
             }
           ]
         },
@@ -1690,7 +1877,7 @@
                 108301009265498
               ],
               "mode": "id",
-              "enabled": false
+              "enabled": true
             },
             {
               "name": "Remove gloves (right)",
@@ -1703,7 +1890,7 @@
                 108301009265498
               ],
               "mode": "id",
-              "enabled": false
+              "enabled": true
             },
             {
               "name": "White sleeves",
@@ -1731,6 +1918,15 @@
               ],
               "mode": "id",
               "enabled": false
+            },
+            {
+              "name": "Remove sleeves (black)",
+              "replace_ids": [
+                2163189692
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://github.com/qrhrqiohj/Fleasion-Asset-Dump/blob/main/Colors/Black.png?raw=true"
             }
           ]
         },
@@ -1752,7 +1948,7 @@
                 109424816769126
               ],
               "mode": "id",
-              "enabled": false
+              "enabled": true
             },
             {
               "name": "Remove watch",
@@ -1769,7 +1965,7 @@
                 95189694288960
               ],
               "mode": "id",
-              "enabled": false
+              "enabled": true
             }
           ]
         }
@@ -1778,7 +1974,7 @@
     {
       "type": "group",
       "name": "Skyboxes (choose one set)",
-      "expanded": false,
+      "expanded": true,
       "children": [
         {
           "type": "group",
@@ -1927,11 +2123,11 @@
         },
         {
           "type": "group",
-          "name": "Abyssal skybox (MADESUMNOISE)",
+          "name": "Remove skybox (working)",
           "expanded": false,
           "children": [
             {
-              "name": "Back",
+              "name": "Remove back",
               "replace_ids": [
                 5099350829,
                 151165214,
@@ -1949,12 +2145,11 @@
                 91458024,
                 4495864450
               ],
-              "mode": "cdn",
-              "enabled": false,
-              "cdn_url": "https://raw.githubusercontent.com/hahahaahhahaahhahahahha/xoxo-config/refs/heads/main/sky%20back.png"
+              "mode": "id",
+              "enabled": true
             },
             {
-              "name": "Down",
+              "name": "Remove down",
               "replace_ids": [
                 5099350794,
                 151165197,
@@ -1972,12 +2167,11 @@
                 91457980,
                 4495864887
               ],
-              "mode": "cdn",
-              "enabled": false,
-              "cdn_url": "https://raw.githubusercontent.com/hahahaahhahaahhahahahha/xoxo-config/refs/heads/main/sky%20down.png"
+              "mode": "id",
+              "enabled": true
             },
             {
-              "name": "Front",
+              "name": "Remove front",
               "replace_ids": [
                 5099350829,
                 151165224,
@@ -1995,12 +2189,11 @@
                 91458024,
                 4495865458
               ],
-              "mode": "cdn",
-              "enabled": false,
-              "cdn_url": "https://raw.githubusercontent.com/hahahaahhahaahhahahahha/xoxo-config/refs/heads/main/sky%20front.png"
+              "mode": "id",
+              "enabled": true
             },
             {
-              "name": "Left",
+              "name": "Remove left",
               "replace_ids": [
                 5099350829,
                 151165191,
@@ -2018,12 +2211,11 @@
                 4495866035,
                 150335620
               ],
-              "mode": "cdn",
-              "enabled": false,
-              "cdn_url": "https://raw.githubusercontent.com/hahahaahhahaahhahahahha/xoxo-config/refs/heads/main/sky%20left.png"
+              "mode": "id",
+              "enabled": true
             },
             {
-              "name": "Right",
+              "name": "Remove right",
               "replace_ids": [
                 5099350829,
                 151165206,
@@ -2041,12 +2233,11 @@
                 91458024,
                 4495866584
               ],
-              "mode": "cdn",
-              "enabled": false,
-              "cdn_url": "https://raw.githubusercontent.com/hahahaahhahaahhahahahha/xoxo-config/refs/heads/main/sky%20right.png"
+              "mode": "id",
+              "enabled": true
             },
             {
-              "name": "Up",
+              "name": "Remove up",
               "replace_ids": [
                 5099350793,
                 151165227,
@@ -2064,9 +2255,8 @@
                 91458002,
                 4495867486
               ],
-              "mode": "cdn",
-              "enabled": false,
-              "cdn_url": "https://raw.githubusercontent.com/hahahaahhahaahhahahahha/xoxo-config/refs/heads/main/sky%20up.png"
+              "mode": "id",
+              "enabled": true
             }
           ]
         }
@@ -2075,12 +2265,12 @@
     {
       "type": "group",
       "name": "Textures & Misc",
-      "expanded": false,
+      "expanded": true,
       "children": [
         {
           "type": "group",
           "name": "Textures",
-          "expanded": false,
+          "expanded": true,
           "children": [
             {
               "name": "Remove all textures",
