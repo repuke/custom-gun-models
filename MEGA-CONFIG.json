@@ -826,7 +826,7 @@
                     118989432392916
                   ],
                   "mode": "id",
-                  "enabled": true
+                  "enabled": false
                 },
                 {
                   "name": "Bottom tube",
@@ -834,7 +834,7 @@
                     82848310957946
                   ],
                   "mode": "cdn",
-                  "enabled": true,
+                  "enabled": false,
                   "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/neowulf/bottom-tube.obj"
                 },
                 {
@@ -843,7 +843,7 @@
                     89290210635737
                   ],
                   "mode": "cdn",
-                  "enabled": true,
+                  "enabled": false,
                   "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/neowulf/top-tube.obj"
                 },
                 {
@@ -853,7 +853,7 @@
                     131336005412236
                   ],
                   "mode": "cdn",
-                  "enabled": true,
+                  "enabled": false,
                   "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/neowulf/magazine.obj"
                 },
                 {
@@ -863,7 +863,7 @@
                     73604567368723
                   ],
                   "mode": "cdn",
-                  "enabled": true,
+                  "enabled": false,
                   "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/neowulf/stock.obj"
                 },
                 {
@@ -872,7 +872,7 @@
                     11841392856
                   ],
                   "mode": "cdn",
-                  "enabled": true,
+                  "enabled": false,
                   "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/neowulf/upper-receiver.obj"
                 }
               ]
@@ -1355,7 +1355,7 @@
         {
           "type": "group",
           "name": "Sight removals",
-          "expanded": false,
+          "expanded": true,
           "children": [
             {
               "name": "Remove Delta sights",
@@ -2131,7 +2131,7 @@
         {
           "type": "group",
           "name": "Armor & accessories",
-          "expanded": false,
+          "expanded": true,
           "children": [
             {
               "name": "Armor / uniform",
