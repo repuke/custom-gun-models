@@ -6,7 +6,7 @@ Public assets and configs for Fleasion.
 
 A single organized config combining custom gun models, sights, weapon sounds, hit/kill effects, player cosmetics, skyboxes, and texture/misc options.
 
-**Download:** [`MEGA-CONFIG.json`](https://raw.githubusercontent.com/repuke/custom-gun-models/main/MEGA-CONFIG.json)
+**Download:** [`MEGA-CONFIG.json`](https://github.com/repuke/custom-gun-models/blob/main/MEGA-CONFIG.json) (click **Raw**)
 
 Put it in `%LOCALAPPDATA%\FleasionNT\configs` and select it in Fleasion. Disable the old configs so only the mega config is active.
 
