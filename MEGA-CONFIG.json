@@ -1978,6 +1978,40 @@
               "enabled": true
             }
           ]
+        },
+        {
+          "type": "group",
+          "name": "Extra sights (Talo)",
+          "expanded": false,
+          "children": [
+            {
+              "name": "Kosaku dot",
+              "replace_ids": [
+                7605603475
+              ],
+              "mode": "id",
+              "enabled": false,
+              "with_id": 2659030505
+            },
+            {
+              "name": "Kosaku frame",
+              "replace_ids": [
+                7605485290
+              ],
+              "mode": "id",
+              "enabled": false,
+              "with_id": 18912724882
+            },
+            {
+              "name": "AUG A1 scope -> dot",
+              "replace_ids": [
+                5273911736
+              ],
+              "mode": "cdn",
+              "enabled": false,
+              "cdn_url": "https://github.com/qrhrqiohj/Fleasion-Asset-Dump/blob/main/Optics/red_dot_small.png?raw=true"
+            }
+          ]
         }
       ]
     },
@@ -2230,6 +2264,88 @@
               "cdn_url": "https://github.com/qrhrqiohj/Fleasion-Asset-Dump/blob/main/Sounds/Ghost%20-%20K7.ogg?raw=true"
             }
           ]
+        },
+        {
+          "type": "group",
+          "name": "Extra weapon sounds (Talo)",
+          "expanded": false,
+          "children": [
+            {
+              "name": "Mac-31 -> K7",
+              "replace_ids": [
+                81426178522956
+              ],
+              "mode": "id",
+              "enabled": false,
+              "with_id": 16075154790
+            },
+            {
+              "name": "Henry shot",
+              "replace_ids": [
+                16075136171
+              ],
+              "mode": "id",
+              "enabled": false,
+              "with_id": 5261013273
+            },
+            {
+              "name": "Henry reload 1",
+              "replace_ids": [
+                16075136778,
+                16075136628,
+                16075136503,
+                16075136388
+              ],
+              "mode": "id",
+              "enabled": false,
+              "with_id": 92224963050849
+            },
+            {
+              "name": "Henry reload 2",
+              "replace_ids": [
+                16075123394
+              ],
+              "mode": "id",
+              "enabled": false,
+              "with_id": 114253445699090
+            },
+            {
+              "name": "M9 -> Blaster",
+              "replace_ids": [
+                16075146698
+              ],
+              "mode": "id",
+              "enabled": false,
+              "with_id": 138074730724614
+            },
+            {
+              "name": "G90 -> Blaster",
+              "replace_ids": [
+                17353531353
+              ],
+              "mode": "id",
+              "enabled": false,
+              "with_id": 138074730724614
+            },
+            {
+              "name": "Xix -> custom",
+              "replace_ids": [
+                16079935327
+              ],
+              "mode": "id",
+              "enabled": false,
+              "with_id": 117572847641467
+            },
+            {
+              "name": "Salt",
+              "replace_ids": [
+                98348748663725
+              ],
+              "mode": "id",
+              "enabled": false,
+              "with_id": 87762198180734
+            }
+          ]
         }
       ]
     },
@@ -2296,6 +2412,15 @@
               "mode": "cdn",
               "enabled": false,
               "cdn_url": "https://raw.githubusercontent.com/hahahaahhahaahhahahahha/xoxo-config/refs/heads/main/c7a2.ogg"
+            },
+            {
+              "name": "Bubble hit sound (Talo)",
+              "replace_ids": [
+                287062939
+              ],
+              "mode": "id",
+              "enabled": false,
+              "with_id": 117027031048601
             }
           ]
         },
@@ -2339,6 +2464,31 @@
               "mode": "id",
               "enabled": false,
               "with_id": 100678470277634
+            },
+            {
+              "name": "Kill sound (Talo)",
+              "replace_ids": [
+                898398768,
+                898398730,
+                898398743
+              ],
+              "mode": "id",
+              "enabled": false,
+              "with_id": 3333907347
+            },
+            {
+              "name": "TF2 headshot (Talo)",
+              "replace_ids": [
+                898398768,
+                898398785,
+                898398795,
+                898398809,
+                898398817,
+                898398837
+              ],
+              "mode": "id",
+              "enabled": false,
+              "with_id": 8255306220
             }
           ]
         },
@@ -2364,6 +2514,15 @@
               "mode": "id",
               "enabled": true,
               "with_id": 15120909603
+            },
+            {
+              "name": "Hitmarker visual (Talo)",
+              "replace_ids": [
+                91589255843429
+              ],
+              "mode": "id",
+              "enabled": false,
+              "with_id": 12472538419
             }
           ]
         },
@@ -4645,6 +4804,70 @@
               ],
               "mode": "id",
               "enabled": false
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "name": "Talo extras",
+          "expanded": false,
+          "children": [
+            {
+              "name": "Tracer",
+              "replace_ids": [
+                2650195052
+              ],
+              "mode": "id",
+              "enabled": false,
+              "with_id": 18145194975
+            },
+            {
+              "name": "Knife equip",
+              "replace_ids": [
+                1073252922,
+                1073252883
+              ],
+              "mode": "id",
+              "enabled": false,
+              "with_id": 87227383450679
+            },
+            {
+              "name": "Lobby music (new years)",
+              "replace_ids": [
+                1843048947
+              ],
+              "mode": "id",
+              "enabled": false,
+              "with_id": 1841480347
+            },
+            {
+              "name": "Minimap arrows",
+              "replace_ids": [
+                2911984939,
+                2911984609
+              ],
+              "mode": "id",
+              "enabled": false,
+              "with_id": 123269646331237
+            },
+            {
+              "name": "Remove muzzle flashes",
+              "replace_ids": [
+                233113663,
+                213222519,
+                872910628
+              ],
+              "mode": "id",
+              "enabled": false
+            },
+            {
+              "name": "Face",
+              "replace_ids": [
+                5196259061
+              ],
+              "mode": "id",
+              "enabled": false,
+              "with_id": 39022809
             }
           ]
         }
