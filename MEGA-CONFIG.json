@@ -946,6 +946,58 @@
             },
             {
               "type": "group",
+              "name": "C25 Shark",
+              "expanded": false,
+              "children": [
+                {
+                  "name": "Trigger",
+                  "replace_ids": [
+                    79410003917755
+                  ],
+                  "mode": "cdn",
+                  "enabled": false,
+                  "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/bcae235/models/c25/shark-trigger.obj"
+                },
+                {
+                  "name": "Charging handle",
+                  "replace_ids": [
+                    83550137677694
+                  ],
+                  "mode": "cdn",
+                  "enabled": false,
+                  "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/bcae235/models/c25/shark-charging-handle.obj"
+                },
+                {
+                  "name": "Stock",
+                  "replace_ids": [
+                    81650368359868
+                  ],
+                  "mode": "cdn",
+                  "enabled": false,
+                  "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/bcae235/models/c25/shark-stock.obj"
+                },
+                {
+                  "name": "Upper receiver",
+                  "replace_ids": [
+                    101934422517203
+                  ],
+                  "mode": "cdn",
+                  "enabled": false,
+                  "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/bcae235/models/c25/shark-upper.obj"
+                },
+                {
+                  "name": "Barrel guard",
+                  "replace_ids": [
+                    93015944840377
+                  ],
+                  "mode": "cdn",
+                  "enabled": false,
+                  "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/bcae235/models/c25/shark-barrel-guard.obj"
+                }
+              ]
+            },
+            {
+              "type": "group",
               "name": "C25 Pumpkin",
               "expanded": false,
               "children": [
