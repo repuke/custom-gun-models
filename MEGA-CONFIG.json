@@ -507,7 +507,7 @@
             {
               "type": "group",
               "name": "C25 Bunny",
-              "expanded": false,
+              "expanded": true,
               "children": [
                 {
                   "name": "Remove default C25 Bunny mesh",
@@ -555,7 +555,7 @@
                     110752351185487
                   ],
                   "mode": "id",
-                  "enabled": true
+                  "enabled": false
                 },
                 {
                   "name": "Bunny C25 body",
@@ -563,7 +563,7 @@
                     101934422517203
                   ],
                   "mode": "cdn",
-                  "enabled": true,
+                  "enabled": false,
                   "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/bunny-c25/c25.obj"
                 },
                 {
@@ -572,7 +572,7 @@
                     120190097660161
                   ],
                   "mode": "cdn",
-                  "enabled": true,
+                  "enabled": false,
                   "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/bunny-c25/bunnies.obj"
                 }
               ]
@@ -1077,7 +1077,7 @@
                     121650917430050
                   ],
                   "mode": "id",
-                  "enabled": false
+                  "enabled": true
                 },
                 {
                   "name": "Grip",
@@ -1085,7 +1085,7 @@
                     110752351185487
                   ],
                   "mode": "cdn",
-                  "enabled": false,
+                  "enabled": true,
                   "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/dragon-c25/grip.obj"
                 },
                 {
@@ -1094,7 +1094,7 @@
                     93015944840377
                   ],
                   "mode": "cdn",
-                  "enabled": false,
+                  "enabled": true,
                   "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/dragon-c25/handguard.obj"
                 },
                 {
@@ -1103,7 +1103,7 @@
                     95998685460289
                   ],
                   "mode": "cdn",
-                  "enabled": false,
+                  "enabled": true,
                   "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/dragon-c25/magazine.obj"
                 },
                 {
@@ -1112,7 +1112,7 @@
                     81650368359868
                   ],
                   "mode": "cdn",
-                  "enabled": false,
+                  "enabled": true,
                   "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/dragon-c25/stock.obj"
                 },
                 {
@@ -1121,7 +1121,7 @@
                     101934422517203
                   ],
                   "mode": "cdn",
-                  "enabled": false,
+                  "enabled": true,
                   "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/dragon-c25/upper.obj"
                 }
               ]
@@ -1531,7 +1531,7 @@
         {
           "type": "group",
           "name": "LMGs",
-          "expanded": false,
+          "expanded": true,
           "children": [
             {
               "type": "group",
@@ -1597,7 +1597,7 @@
                     97315642503164
                   ],
                   "mode": "id",
-                  "enabled": true
+                  "enabled": false
                 },
                 {
                   "name": "Magazine",
@@ -1605,7 +1605,7 @@
                     75700103861458
                   ],
                   "mode": "cdn",
-                  "enabled": true,
+                  "enabled": false,
                   "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/rpk12/mag.obj"
                 },
                 {
@@ -1614,7 +1614,7 @@
                     85024472103262
                   ],
                   "mode": "cdn",
-                  "enabled": true,
+                  "enabled": false,
                   "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/rpk12/gunbody.obj"
                 },
                 {
@@ -1623,7 +1623,7 @@
                     103899204487700
                   ],
                   "mode": "cdn",
-                  "enabled": true,
+                  "enabled": false,
                   "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/rpk12/upper.obj"
                 }
               ]
@@ -1755,7 +1755,7 @@
         {
           "type": "group",
           "name": "Sight replacements (optional)",
-          "expanded": false,
+          "expanded": true,
           "children": [
             {
               "name": "EXPS3 Holo with delta reticle",
@@ -1798,7 +1798,7 @@
         {
           "type": "group",
           "name": "Eris OLED (optional)",
-          "expanded": false,
+          "expanded": true,
           "children": [
             {
               "name": "Eris OLED - Delta remove",
@@ -1810,7 +1810,7 @@
                 113925576518944
               ],
               "mode": "cdn",
-              "enabled": false,
+              "enabled": true,
               "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/sights/eris-oled.obj"
             },
             {
@@ -1819,7 +1819,7 @@
                 105810456108218
               ],
               "mode": "cdn",
-              "enabled": false,
+              "enabled": true,
               "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/sights/eris-oled.obj"
             },
             {
@@ -1829,7 +1829,7 @@
                 2659030505
               ],
               "mode": "id",
-              "enabled": false
+              "enabled": true
             },
             {
               "name": "Eris OLED - Delta",
@@ -1837,7 +1837,7 @@
                 90184737982230
               ],
               "mode": "cdn",
-              "enabled": false,
+              "enabled": true,
               "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/sights/eris-oled.obj"
             },
             {
@@ -1846,7 +1846,7 @@
                 2695037123
               ],
               "mode": "id",
-              "enabled": false,
+              "enabled": true,
               "with_id": 2659030505
             }
           ]
@@ -1854,7 +1854,7 @@
         {
           "type": "group",
           "name": "Sight removals",
-          "expanded": false,
+          "expanded": true,
           "children": [
             {
               "name": "Remove Delta sights",
@@ -1893,7 +1893,7 @@
                 109566159847738
               ],
               "mode": "id",
-              "enabled": true
+              "enabled": false
             },
             {
               "name": "Remove new sight set",
@@ -1982,7 +1982,7 @@
         {
           "type": "group",
           "name": "Extra sights (Talo)",
-          "expanded": false,
+          "expanded": true,
           "children": [
             {
               "name": "Kosaku dot",
@@ -2216,7 +2216,7 @@
                 16075138319
               ],
               "mode": "cdn",
-              "enabled": false,
+              "enabled": true,
               "cdn_url": "https://github.com/qrhrqiohj/Fleasion-Asset-Dump/blob/main/Sounds/Waw%20-%20Stg44.ogg?raw=true"
             },
             {
@@ -2225,7 +2225,7 @@
                 16075138319
               ],
               "mode": "cdn",
-              "enabled": false,
+              "enabled": true,
               "cdn_url": "https://raw.githubusercontent.com/hahahaahhahaahhahahahha/xoxo-config/refs/heads/main/c25.ogg"
             }
           ]
@@ -2268,7 +2268,7 @@
         {
           "type": "group",
           "name": "Extra weapon sounds (Talo)",
-          "expanded": false,
+          "expanded": true,
           "children": [
             {
               "name": "Mac-31 -> K7",
@@ -2352,12 +2352,12 @@
     {
       "type": "group",
       "name": "Hit & Kill Effects",
-      "expanded": true,
+      "expanded": false,
       "children": [
         {
           "type": "group",
           "name": "Hitsounds (choose one)",
-          "expanded": false,
+          "expanded": true,
           "children": [
             {
               "name": "Osu hitsound",
@@ -2365,7 +2365,7 @@
                 287062939
               ],
               "mode": "id",
-              "enabled": true,
+              "enabled": false,
               "with_id": 7147954330
             },
             {
@@ -2427,7 +2427,7 @@
         {
           "type": "group",
           "name": "Killsounds (choose one)",
-          "expanded": false,
+          "expanded": true,
           "children": [
             {
               "name": "Custom killsound",
@@ -2495,7 +2495,7 @@
         {
           "type": "group",
           "name": "Hitmarkers (choose one)",
-          "expanded": false,
+          "expanded": true,
           "children": [
             {
               "name": "Pink hitmarker",
@@ -2529,7 +2529,7 @@
         {
           "type": "group",
           "name": "Sound Library (extra)",
-          "expanded": false,
+          "expanded": true,
           "children": [
             {
               "name": "Redcoat",
@@ -2816,7 +2816,7 @@
                 287062939
               ],
               "mode": "id",
-              "enabled": false,
+              "enabled": true,
               "with_id": 18807584847
             },
             {
@@ -2965,6 +2965,91 @@
       "children": [
         {
           "type": "group",
+          "name": "Arms (wgloves)",
+          "expanded": false,
+          "children": [
+            {
+              "name": "Remove default left arm",
+              "replace_ids": [
+                110770977399083,
+                97227571258312,
+                113984862329608,
+                87609398036047,
+                81315314410608,
+                87931377896090,
+                135951047174912,
+                117817582853198,
+                108016769059044,
+                95195898102733,
+                95189694288960,
+                106591579144429,
+                11663919259887,
+                116639919259887,
+                110858584893851,
+                124584494443746,
+                77077880424722,
+                108301009265498,
+                83033169369113,
+                111525819308010
+              ],
+              "mode": "id",
+              "enabled": true
+            },
+            {
+              "name": "Remove default right arm",
+              "replace_ids": [
+                124601434644304,
+                134502110888591,
+                126061859441384,
+                131346006514353,
+                78459158577279,
+                108301009265498,
+                108128334741270,
+                140242362964055
+              ],
+              "mode": "id",
+              "enabled": true
+            },
+            {
+              "name": "Wgloves left arm",
+              "replace_ids": [
+                110770977399083
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/a83ae92/models/player/wgloves-left.obj"
+            },
+            {
+              "name": "Wgloves right arm",
+              "replace_ids": [
+                124601434644304
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/a83ae92/models/player/wgloves-right.obj"
+            },
+            {
+              "name": "Sosiski left arm (thin)",
+              "replace_ids": [
+                110770977399083
+              ],
+              "mode": "cdn",
+              "enabled": false,
+              "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/a83ae92/models/player/sosiski-left.obj"
+            },
+            {
+              "name": "Sosiski right arm (thin)",
+              "replace_ids": [
+                124601434644304
+              ],
+              "mode": "cdn",
+              "enabled": false,
+              "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/a83ae92/models/player/sosiski-right.obj"
+            }
+          ]
+        },
+        {
+          "type": "group",
           "name": "Skeleton arms (762x39z)",
           "expanded": false,
           "children": [
@@ -3033,7 +3118,7 @@
         {
           "type": "group",
           "name": "Left arm (choose one)",
-          "expanded": false,
+          "expanded": true,
           "children": [
             {
               "name": "Remove left arm",
@@ -3060,41 +3145,14 @@
                 111525819308010
               ],
               "mode": "id",
-              "enabled": true
-            },
-            {
-              "name": "Skinny left arm",
-              "replace_ids": [
-                110770977399083,
-                97227571258312,
-                113984862329608,
-                87609398036047,
-                81315314410608,
-                87931377896090,
-                135951047174912,
-                117817582853198,
-                108016769059044,
-                95195898102733,
-                95189694288960,
-                106591579144429,
-                11663919259887,
-                110858584893851,
-                124584494443746,
-                77077880424722,
-                108301009265498,
-                83033169369113,
-                111525819308010
-              ],
-              "mode": "cdn",
-              "enabled": true,
-              "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/player/left-arm-skinny.obj"
+              "enabled": false
             }
           ]
         },
         {
           "type": "group",
           "name": "Right arm (choose one)",
-          "expanded": false,
+          "expanded": true,
           "children": [
             {
               "name": "Remove right arm",
@@ -3109,23 +3167,7 @@
                 140242362964055
               ],
               "mode": "id",
-              "enabled": true
-            },
-            {
-              "name": "Skinny right arm",
-              "replace_ids": [
-                124601434644304,
-                134502110888591,
-                126061859441384,
-                131346006514353,
-                78459158577279,
-                108301009265498,
-                108128334741270,
-                140242362964055
-              ],
-              "mode": "cdn",
-              "enabled": true,
-              "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/player/right-arm-skinny.obj"
+              "enabled": false
             },
             {
               "name": "Textured right sleeve",
@@ -3133,7 +3175,7 @@
                 108128334741270
               ],
               "mode": "cdn",
-              "enabled": true,
+              "enabled": false,
               "cdn_url": "https://raw.githubusercontent.com/MuddyGiraffe347/fleasion-assests/refs/heads/main/rightsleeve.obj"
             }
           ]
@@ -3141,7 +3183,7 @@
         {
           "type": "group",
           "name": "Gloves & sleeves",
-          "expanded": true,
+          "expanded": false,
           "children": [
             {
               "name": "Remove gloves (left)",
@@ -3234,7 +3276,7 @@
                 109424816769126
               ],
               "mode": "id",
-              "enabled": true
+              "enabled": false
             },
             {
               "name": "Remove watch",
@@ -3251,7 +3293,7 @@
                 95189694288960
               ],
               "mode": "id",
-              "enabled": true
+              "enabled": false
             }
           ]
         }
@@ -3260,7 +3302,7 @@
     {
       "type": "group",
       "name": "Skyboxes (choose one set)",
-      "expanded": true,
+      "expanded": false,
       "children": [
         {
           "type": "group",
@@ -3294,7 +3336,7 @@
                 12261809766
               ],
               "mode": "cdn",
-              "enabled": true,
+              "enabled": false,
               "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/skyboxes/night/back.png"
             },
             {
@@ -3323,7 +3365,7 @@
                 12261813110
               ],
               "mode": "cdn",
-              "enabled": true,
+              "enabled": false,
               "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/skyboxes/night/down.png"
             },
             {
@@ -3353,7 +3395,7 @@
                 2108482231
               ],
               "mode": "cdn",
-              "enabled": true,
+              "enabled": false,
               "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/skyboxes/night/front.png"
             },
             {
@@ -3383,7 +3425,7 @@
                 10196550128
               ],
               "mode": "cdn",
-              "enabled": true,
+              "enabled": false,
               "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/skyboxes/night/left.png"
             },
             {
@@ -3413,7 +3455,7 @@
                 10196549902
               ],
               "mode": "cdn",
-              "enabled": true,
+              "enabled": false,
               "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/skyboxes/night/right.png"
             },
             {
@@ -3443,7 +3485,7 @@
                 12261813678
               ],
               "mode": "cdn",
-              "enabled": true,
+              "enabled": false,
               "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/skyboxes/night/up.png"
             }
           ]
@@ -3852,7 +3894,7 @@
                 12261809766
               ],
               "mode": "cdn",
-              "enabled": false,
+              "enabled": true,
               "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/skyboxes/chill-gray/back.png"
             },
             {
@@ -3881,7 +3923,7 @@
                 12261813110
               ],
               "mode": "cdn",
-              "enabled": false,
+              "enabled": true,
               "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/skyboxes/chill-gray/down.png"
             },
             {
@@ -3911,7 +3953,7 @@
                 2108482231
               ],
               "mode": "cdn",
-              "enabled": false,
+              "enabled": true,
               "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/skyboxes/chill-gray/front.png"
             },
             {
@@ -3941,7 +3983,7 @@
                 10196550128
               ],
               "mode": "cdn",
-              "enabled": false,
+              "enabled": true,
               "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/skyboxes/chill-gray/left.png"
             },
             {
@@ -3971,7 +4013,7 @@
                 10196549902
               ],
               "mode": "cdn",
-              "enabled": false,
+              "enabled": true,
               "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/skyboxes/chill-gray/right.png"
             },
             {
@@ -4001,7 +4043,7 @@
                 12261813678
               ],
               "mode": "cdn",
-              "enabled": false,
+              "enabled": true,
               "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/skyboxes/chill-gray/up.png"
             }
           ]
@@ -4749,7 +4791,7 @@
     {
       "type": "group",
       "name": "Textures & Misc",
-      "expanded": true,
+      "expanded": false,
       "children": [
         {
           "type": "group",
