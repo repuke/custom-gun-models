@@ -3,7 +3,7 @@
     {
       "type": "group",
       "name": "Weapon Models",
-      "expanded": false,
+      "expanded": true,
       "children": [
         {
           "type": "group",
@@ -43,7 +43,7 @@
                     5173454066
                   ],
                   "mode": "id",
-                  "enabled": true
+                  "enabled": false
                 },
                 {
                   "name": "Gun body framework 1",
@@ -51,7 +51,7 @@
                     105190109814524
                   ],
                   "mode": "cdn",
-                  "enabled": true,
+                  "enabled": false,
                   "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/ak105/gun-body-framework-1.obj"
                 },
                 {
@@ -60,7 +60,7 @@
                     91895782843157
                   ],
                   "mode": "cdn",
-                  "enabled": true,
+                  "enabled": false,
                   "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/ak105/gun-body-framework-2.obj"
                 },
                 {
@@ -69,7 +69,7 @@
                     132529074488729
                   ],
                   "mode": "cdn",
-                  "enabled": true,
+                  "enabled": false,
                   "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/ak105/magazine.obj"
                 }
               ]
@@ -85,7 +85,7 @@
                     110851932589511
                   ],
                   "mode": "cdn",
-                  "enabled": true,
+                  "enabled": false,
                   "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/asval/asval-main.obj"
                 },
                 {
@@ -94,7 +94,7 @@
                     138309213259783
                   ],
                   "mode": "cdn",
-                  "enabled": true,
+                  "enabled": false,
                   "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/asval/barrel.obj"
                 },
                 {
@@ -103,7 +103,7 @@
                     137629497500873
                   ],
                   "mode": "cdn",
-                  "enabled": true,
+                  "enabled": false,
                   "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/asval/handguard.obj"
                 }
               ]
@@ -150,7 +150,7 @@
                     112934980702406
                   ],
                   "mode": "id",
-                  "enabled": false
+                  "enabled": true
                 },
                 {
                   "name": "Remove default Neowulf parts (set 2)",
@@ -165,7 +165,7 @@
                     11195516398
                   ],
                   "mode": "id",
-                  "enabled": false
+                  "enabled": true
                 },
                 {
                   "name": "Remove default Neowulf parts (set 3)",
@@ -213,7 +213,7 @@
                     81852063362216
                   ],
                   "mode": "id",
-                  "enabled": false
+                  "enabled": true
                 },
                 {
                   "name": "Abyssal handguard",
@@ -221,7 +221,7 @@
                     89290210635737
                   ],
                   "mode": "cdn",
-                  "enabled": false,
+                  "enabled": true,
                   "cdn_url": "https://raw.githubusercontent.com/hahahaahhahaahhahahahha/xoxo-config/refs/heads/main/abyssal%20handgaurd.obj"
                 },
                 {
@@ -230,7 +230,7 @@
                     131336005412236
                   ],
                   "mode": "cdn",
-                  "enabled": false,
+                  "enabled": true,
                   "cdn_url": "https://raw.githubusercontent.com/hahahaahhahaahhahahahha/xoxo-config/refs/heads/main/jellyfish%20mag.obj"
                 },
                 {
@@ -240,7 +240,7 @@
                     104269594108255
                   ],
                   "mode": "cdn",
-                  "enabled": false,
+                  "enabled": true,
                   "cdn_url": "https://raw.githubusercontent.com/hahahaahhahaahhahahahha/xoxo-config/refs/heads/main/abyssal%20barrel.obj"
                 },
                 {
@@ -250,7 +250,7 @@
                     117210674994812
                   ],
                   "mode": "cdn",
-                  "enabled": false,
+                  "enabled": true,
                   "cdn_url": "https://raw.githubusercontent.com/hahahaahhahaahhahahahha/xoxo-config/refs/heads/main/abyssal%20stock%20version3.obj"
                 },
                 {
@@ -259,7 +259,7 @@
                     98451836713711
                   ],
                   "mode": "cdn",
-                  "enabled": false,
+                  "enabled": true,
                   "cdn_url": "https://raw.githubusercontent.com/hahahaahhahaahhahahahha/xoxo-config/refs/heads/main/stock%20part%20abyssal5.obj"
                 },
                 {
@@ -268,7 +268,7 @@
                     87874553953839
                   ],
                   "mode": "cdn",
-                  "enabled": false,
+                  "enabled": true,
                   "cdn_url": "https://raw.githubusercontent.com/hahahaahhahaahhahahahha/xoxo-config/refs/heads/main/lower%20abyssal%20final%202.obj"
                 },
                 {
@@ -277,7 +277,7 @@
                     11841392856
                   ],
                   "mode": "cdn",
-                  "enabled": false,
+                  "enabled": true,
                   "cdn_url": "https://raw.githubusercontent.com/hahahaahhahaahhahahahha/xoxo-config/refs/heads/main/body%20upper1.obj"
                 },
                 {
@@ -286,7 +286,7 @@
                     88973041647543
                   ],
                   "mode": "cdn",
-                  "enabled": false,
+                  "enabled": true,
                   "cdn_url": "https://raw.githubusercontent.com/hahahaahhahaahhahahahha/xoxo-config/refs/heads/main/abyssal%20grip.obj"
                 },
                 {
@@ -295,7 +295,7 @@
                     127348203725162
                   ],
                   "mode": "cdn",
-                  "enabled": false,
+                  "enabled": true,
                   "cdn_url": "https://raw.githubusercontent.com/hahahaahhahaahhahahahha/xoxo-config/refs/heads/main/trigger%20might%20be%204%20much.obj"
                 }
               ]
@@ -555,7 +555,7 @@
                     110752351185487
                   ],
                   "mode": "id",
-                  "enabled": false
+                  "enabled": true
                 },
                 {
                   "name": "Bunny C25 body",
@@ -563,7 +563,7 @@
                     101934422517203
                   ],
                   "mode": "cdn",
-                  "enabled": false,
+                  "enabled": true,
                   "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/bunny-c25/c25.obj"
                 },
                 {
@@ -572,7 +572,7 @@
                     120190097660161
                   ],
                   "mode": "cdn",
-                  "enabled": false,
+                  "enabled": true,
                   "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/bunny-c25/bunnies.obj"
                 }
               ]
@@ -651,7 +651,7 @@
                     120190097660161
                   ],
                   "mode": "id",
-                  "enabled": true
+                  "enabled": false
                 },
                 {
                   "name": "Railgun body",
@@ -659,7 +659,7 @@
                     133677352806453
                   ],
                   "mode": "cdn",
-                  "enabled": true,
+                  "enabled": false,
                   "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/c25/railgun.obj"
                 }
               ]
@@ -1232,8 +1232,110 @@
         },
         {
           "type": "group",
+          "name": "LMGs",
+          "expanded": false,
+          "children": [
+            {
+              "type": "group",
+              "name": "RPK-12",
+              "expanded": false,
+              "children": [
+                {
+                  "name": "Remove default RPK-12 parts",
+                  "replace_ids": [
+                    89637925043000,
+                    112476088101093,
+                    72465075836061,
+                    120794451707743,
+                    77803925539325,
+                    103899204487700,
+                    125068555538360,
+                    82525489568349,
+                    122345359790608,
+                    95164555848906,
+                    114708436476511,
+                    125401021861491,
+                    85024472103262,
+                    89739621934764,
+                    110303651052248,
+                    78281514217174,
+                    95544733414345,
+                    87498733542590,
+                    135341693661202,
+                    105636998236093,
+                    72120594291905,
+                    110994570456039,
+                    139618618544475,
+                    111498388651921,
+                    109040616544260,
+                    103255980786427,
+                    121562224663836,
+                    92916851742282,
+                    89309317088789,
+                    136714073777796,
+                    134670671947114,
+                    120406862564924,
+                    107866348613087,
+                    86402203721502,
+                    119277352400045,
+                    90426337102159,
+                    102083929416935,
+                    108512828465682,
+                    139332387826601,
+                    93375070539448,
+                    76388251767446,
+                    91005794818311,
+                    128718344042144,
+                    127569132324305,
+                    129105867974565,
+                    81090201287171,
+                    93227693019873,
+                    108294367675205,
+                    87639889605011,
+                    138223805292323,
+                    117666311079513,
+                    99714398570642,
+                    125880505784096,
+                    97315642503164
+                  ],
+                  "mode": "id",
+                  "enabled": true
+                },
+                {
+                  "name": "Magazine",
+                  "replace_ids": [
+                    75700103861458
+                  ],
+                  "mode": "cdn",
+                  "enabled": true,
+                  "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/rpk12/mag.obj"
+                },
+                {
+                  "name": "Gun body",
+                  "replace_ids": [
+                    85024472103262
+                  ],
+                  "mode": "cdn",
+                  "enabled": true,
+                  "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/rpk12/gunbody.obj"
+                },
+                {
+                  "name": "Upper",
+                  "replace_ids": [
+                    103899204487700
+                  ],
+                  "mode": "cdn",
+                  "enabled": true,
+                  "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/rpk12/upper.obj"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "group",
           "name": "Snipers",
-          "expanded": true,
+          "expanded": false,
           "children": [
             {
               "type": "group",
@@ -1269,7 +1371,7 @@
                     134638872569749
                   ],
                   "mode": "id",
-                  "enabled": true
+                  "enabled": false
                 },
                 {
                   "name": "SSG no-scope model",
@@ -1277,7 +1379,7 @@
                     118747751717697
                   ],
                   "mode": "cdn",
-                  "enabled": true,
+                  "enabled": false,
                   "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/ssg-cslr/ssg-noscope.obj"
                 }
               ]
@@ -1293,7 +1395,7 @@
                     103921822846176
                   ],
                   "mode": "cdn",
-                  "enabled": true,
+                  "enabled": false,
                   "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/ssg-trg-42/trg-42.obj"
                 },
                 {
@@ -1302,8 +1404,44 @@
                     5173476638
                   ],
                   "mode": "cdn",
-                  "enabled": true,
+                  "enabled": false,
                   "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/ssg-trg-42/attachments.obj"
+                }
+              ]
+            },
+            {
+              "type": "group",
+              "name": "AWS (Godzilla)",
+              "expanded": false,
+              "children": [
+                {
+                  "name": "Remove default AWS parts",
+                  "replace_ids": [
+                    129113101764482,
+                    124430904614435,
+                    114994232233910,
+                    112058153739952
+                  ],
+                  "mode": "id",
+                  "enabled": true
+                },
+                {
+                  "name": "Body (Godzilla)",
+                  "replace_ids": [
+                    103205713702316
+                  ],
+                  "mode": "cdn",
+                  "enabled": true,
+                  "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/aws-godzilla/body.obj"
+                },
+                {
+                  "name": "Magazine (Godzilla)",
+                  "replace_ids": [
+                    131371192257631
+                  ],
+                  "mode": "cdn",
+                  "enabled": true,
+                  "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/aws-godzilla/mag.obj"
                 }
               ]
             }
@@ -1319,7 +1457,7 @@
         {
           "type": "group",
           "name": "Sight replacements (optional)",
-          "expanded": true,
+          "expanded": false,
           "children": [
             {
               "name": "EXPS3 Holo with delta reticle",
@@ -1371,7 +1509,7 @@
         {
           "type": "group",
           "name": "Sight removals",
-          "expanded": true,
+          "expanded": false,
           "children": [
             {
               "name": "Remove Delta sights",
@@ -1753,12 +1891,12 @@
     {
       "type": "group",
       "name": "Hit & Kill Effects",
-      "expanded": false,
+      "expanded": true,
       "children": [
         {
           "type": "group",
           "name": "Hitsounds (choose one)",
-          "expanded": true,
+          "expanded": false,
           "children": [
             {
               "name": "Osu hitsound",
@@ -1819,7 +1957,7 @@
         {
           "type": "group",
           "name": "Killsounds (choose one)",
-          "expanded": true,
+          "expanded": false,
           "children": [
             {
               "name": "Custom killsound",
@@ -1862,7 +2000,7 @@
         {
           "type": "group",
           "name": "Hitmarkers (choose one)",
-          "expanded": true,
+          "expanded": false,
           "children": [
             {
               "name": "Pink hitmarker",
@@ -1870,7 +2008,7 @@
                 91589255843429
               ],
               "mode": "id",
-              "enabled": true,
+              "enabled": false,
               "with_id": 18507209455
             },
             {
@@ -1879,8 +2017,438 @@
                 91589255843429
               ],
               "mode": "id",
-              "enabled": false,
+              "enabled": true,
               "with_id": 15120909603
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "name": "Sound Library (extra)",
+          "expanded": false,
+          "children": [
+            {
+              "name": "Redcoat",
+              "replace_ids": [
+                287062939
+              ],
+              "mode": "id",
+              "enabled": false,
+              "with_id": 8493199694385
+            },
+            {
+              "name": "Tear Drop",
+              "replace_ids": [
+                287062939
+              ],
+              "mode": "id",
+              "enabled": false,
+              "with_id": 78279734144949
+            },
+            {
+              "name": "Thalash",
+              "replace_ids": [
+                287062939
+              ],
+              "mode": "id",
+              "enabled": false,
+              "with_id": 100099521104912
+            },
+            {
+              "name": "Mw2 Hit",
+              "replace_ids": [
+                287062939
+              ],
+              "mode": "id",
+              "enabled": false,
+              "with_id": 18672611201
+            },
+            {
+              "name": "Mw2019 Hit Sound",
+              "replace_ids": [
+                287062939
+              ],
+              "mode": "id",
+              "enabled": false,
+              "with_id": 1874786194
+            },
+            {
+              "name": "Xonotic Hit Sound",
+              "replace_ids": [
+                287062939
+              ],
+              "mode": "id",
+              "enabled": false,
+              "with_id": 18672696676
+            },
+            {
+              "name": "MC Bow Ding",
+              "replace_ids": [
+                287062939
+              ],
+              "mode": "id",
+              "enabled": false,
+              "with_id": 18973220409
+            },
+            {
+              "name": "MC Damage",
+              "replace_ids": [
+                287062939
+              ],
+              "mode": "id",
+              "enabled": false,
+              "with_id": 18975323023
+            },
+            {
+              "name": "Railgun Crit",
+              "replace_ids": [
+                287062939
+              ],
+              "mode": "id",
+              "enabled": false,
+              "with_id": 90143859233891
+            },
+            {
+              "name": "Roblox Oof",
+              "replace_ids": [
+                287062939
+              ],
+              "mode": "id",
+              "enabled": false,
+              "with_id": 18973218883
+            },
+            {
+              "name": "Steve Hurt",
+              "replace_ids": [
+                287062939
+              ],
+              "mode": "id",
+              "enabled": false,
+              "with_id": 18973521078
+            },
+            {
+              "name": "Bamboohs",
+              "replace_ids": [
+                287062939
+              ],
+              "mode": "id",
+              "enabled": false,
+              "with_id": 101769441669505
+            },
+            {
+              "name": "Bf1 Headshot",
+              "replace_ids": [
+                287062939
+              ],
+              "mode": "id",
+              "enabled": false,
+              "with_id": 98536036581961
+            },
+            {
+              "name": "Bocw Ks 2",
+              "replace_ids": [
+                287062939
+              ],
+              "mode": "id",
+              "enabled": false,
+              "with_id": 111586280599406
+            },
+            {
+              "name": "Bonk",
+              "replace_ids": [
+                287062939
+              ],
+              "mode": "id",
+              "enabled": false,
+              "with_id": 18852292496
+            },
+            {
+              "name": "Cd Crack",
+              "replace_ids": [
+                287062939
+              ],
+              "mode": "id",
+              "enabled": false,
+              "with_id": 11604314501224
+            },
+            {
+              "name": "Chest08",
+              "replace_ids": [
+                287062939
+              ],
+              "mode": "id",
+              "enabled": false,
+              "with_id": 124511236637135
+            },
+            {
+              "name": "Counter3",
+              "replace_ids": [
+                287062939
+              ],
+              "mode": "id",
+              "enabled": false,
+              "with_id": 75669592704000
+            },
+            {
+              "name": "Dc Hs",
+              "replace_ids": [
+                287062939
+              ],
+              "mode": "id",
+              "enabled": false,
+              "with_id": 1093235535603
+            },
+            {
+              "name": "Turntable Scratch",
+              "replace_ids": [
+                287062939
+              ],
+              "mode": "id",
+              "enabled": false,
+              "with_id": 90319599300169
+            },
+            {
+              "name": "Explode 11",
+              "replace_ids": [
+                287062939
+              ],
+              "mode": "id",
+              "enabled": false,
+              "with_id": 12543683780461
+            },
+            {
+              "name": "Fortnite Shield Crack",
+              "replace_ids": [
+                287062939
+              ],
+              "mode": "id",
+              "enabled": false,
+              "with_id": 92794380963797
+            },
+            {
+              "name": "Fortnite Shield Crack 2",
+              "replace_ids": [
+                287062939
+              ],
+              "mode": "id",
+              "enabled": false,
+              "with_id": 10625113574314
+            },
+            {
+              "name": "Kovaaks",
+              "replace_ids": [
+                287062939
+              ],
+              "mode": "id",
+              "enabled": false,
+              "with_id": 18532173406
+            },
+            {
+              "name": "Meat Punch 1",
+              "replace_ids": [
+                287062939
+              ],
+              "mode": "id",
+              "enabled": false,
+              "with_id": 17862157776
+            },
+            {
+              "name": "Meat Punch 2",
+              "replace_ids": [
+                287062939
+              ],
+              "mode": "id",
+              "enabled": false,
+              "with_id": 18762157415
+            },
+            {
+              "name": "Meat Punch 3",
+              "replace_ids": [
+                287062939
+              ],
+              "mode": "id",
+              "enabled": false,
+              "with_id": 18762156944
+            },
+            {
+              "name": "Osu",
+              "replace_ids": [
+                287062939
+              ],
+              "mode": "id",
+              "enabled": false,
+              "with_id": 7147954330
+            },
+            {
+              "name": "Peg",
+              "replace_ids": [
+                287062939
+              ],
+              "mode": "id",
+              "enabled": false,
+              "with_id": 18852132723
+            },
+            {
+              "name": "Peg Low",
+              "replace_ids": [
+                287062939
+              ],
+              "mode": "id",
+              "enabled": false,
+              "with_id": 18852131011
+            },
+            {
+              "name": "PvZ Gw",
+              "replace_ids": [
+                287062939
+              ],
+              "mode": "id",
+              "enabled": false,
+              "with_id": 100678470277634
+            },
+            {
+              "name": "Rust Headshot",
+              "replace_ids": [
+                287062939
+              ],
+              "mode": "id",
+              "enabled": false,
+              "with_id": 18807584847
+            },
+            {
+              "name": "Sata andat",
+              "replace_ids": [
+                287062939
+              ],
+              "mode": "id",
+              "enabled": false,
+              "with_id": 89416125131
+            },
+            {
+              "name": "Small Bonk",
+              "replace_ids": [
+                287062939
+              ],
+              "mode": "id",
+              "enabled": false,
+              "with_id": 18852290569
+            },
+            {
+              "name": "Taunt Pizz Tower",
+              "replace_ids": [
+                287062939
+              ],
+              "mode": "id",
+              "enabled": false,
+              "with_id": 173544704760699
+            },
+            {
+              "name": "Tf2",
+              "replace_ids": [
+                287062939
+              ],
+              "mode": "id",
+              "enabled": false,
+              "with_id": 8255306220
+            },
+            {
+              "name": "The Division Headshot",
+              "replace_ids": [
+                287062939
+              ],
+              "mode": "id",
+              "enabled": false,
+              "with_id": 119128656977230
+            },
+            {
+              "name": "Toinks",
+              "replace_ids": [
+                287062939
+              ],
+              "mode": "id",
+              "enabled": false,
+              "with_id": 140197498186770
+            },
+            {
+              "name": "Toink Rhythm Doctor",
+              "replace_ids": [
+                287062939
+              ],
+              "mode": "id",
+              "enabled": false,
+              "with_id": 94987896515121
+            },
+            {
+              "name": "th(touhou) Attack3",
+              "replace_ids": [
+                287062939
+              ],
+              "mode": "id",
+              "enabled": false,
+              "with_id": 77860370181388
+            },
+            {
+              "name": "th Bonus2",
+              "replace_ids": [
+                287062939
+              ],
+              "mode": "id",
+              "enabled": false,
+              "with_id": 86896735554904
+            },
+            {
+              "name": "th Bonus3",
+              "replace_ids": [
+                287062939
+              ],
+              "mode": "id",
+              "enabled": false,
+              "with_id": 8437330334987
+            },
+            {
+              "name": "th Dead",
+              "replace_ids": [
+                287062939
+              ],
+              "mode": "id",
+              "enabled": false,
+              "with_id": 120393784701757
+            },
+            {
+              "name": "th Spellcard",
+              "replace_ids": [
+                287062939
+              ],
+              "mode": "id",
+              "enabled": false,
+              "with_id": 8933439770859
+            },
+            {
+              "name": "th Twinkle",
+              "replace_ids": [
+                287062939
+              ],
+              "mode": "id",
+              "enabled": false,
+              "with_id": 78236209884263
+            },
+            {
+              "name": "th Twinkle2",
+              "replace_ids": [
+                287062939
+              ],
+              "mode": "id",
+              "enabled": false,
+              "with_id": 90712014545200
+            },
+            {
+              "name": "Oni",
+              "replace_ids": [
+                287062939
+              ],
+              "mode": "id",
+              "enabled": false,
+              "with_id": 105751896439861
             }
           ]
         }
@@ -1889,7 +2457,7 @@
     {
       "type": "group",
       "name": "Player Appearance",
-      "expanded": false,
+      "expanded": true,
       "children": [
         {
           "type": "group",
@@ -1988,7 +2556,7 @@
                 111525819308010
               ],
               "mode": "id",
-              "enabled": false
+              "enabled": true
             },
             {
               "name": "Skinny left arm",
@@ -2014,7 +2582,7 @@
                 111525819308010
               ],
               "mode": "cdn",
-              "enabled": false,
+              "enabled": true,
               "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/player/left-arm-skinny.obj"
             }
           ]
@@ -2037,7 +2605,7 @@
                 140242362964055
               ],
               "mode": "id",
-              "enabled": false
+              "enabled": true
             },
             {
               "name": "Skinny right arm",
@@ -2052,7 +2620,7 @@
                 140242362964055
               ],
               "mode": "cdn",
-              "enabled": false,
+              "enabled": true,
               "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/player/right-arm-skinny.obj"
             },
             {
@@ -2061,7 +2629,7 @@
                 108128334741270
               ],
               "mode": "cdn",
-              "enabled": false,
+              "enabled": true,
               "cdn_url": "https://raw.githubusercontent.com/MuddyGiraffe347/fleasion-assests/refs/heads/main/rightsleeve.obj"
             }
           ]
@@ -2069,7 +2637,7 @@
         {
           "type": "group",
           "name": "Gloves & sleeves",
-          "expanded": false,
+          "expanded": true,
           "children": [
             {
               "name": "Remove gloves (left)",
@@ -2082,7 +2650,7 @@
                 108301009265498
               ],
               "mode": "id",
-              "enabled": true
+              "enabled": false
             },
             {
               "name": "Remove gloves (right)",
@@ -2095,7 +2663,7 @@
                 108301009265498
               ],
               "mode": "id",
-              "enabled": true
+              "enabled": false
             },
             {
               "name": "White sleeves",
@@ -2373,6 +2941,936 @@
               "mode": "cdn",
               "enabled": true,
               "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/skyboxes/night/up.png"
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "name": "Blue skybox",
+          "expanded": false,
+          "children": [
+            {
+              "name": "Back",
+              "replace_ids": [
+                5099350829,
+                151165214,
+                323494035,
+                159005370,
+                591058823,
+                600830446,
+                6444884337,
+                144933338,
+                9544505500,
+                153695414,
+                150335574,
+                2673271663,
+                15063412549,
+                91458024,
+                4495864450,
+                16846681299,
+                2108482005,
+                14147881792,
+                135908632589654,
+                84214501374682,
+                10196550937,
+                12261809766
+              ],
+              "mode": "cdn",
+              "enabled": false,
+              "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/skyboxes/blue/back.png"
+            },
+            {
+              "name": "Down",
+              "replace_ids": [
+                5099350794,
+                151165197,
+                323494368,
+                858422412,
+                591059876,
+                600831635,
+                6444884785,
+                144931530,
+                9544547905,
+                153695352,
+                150335585,
+                2673271148,
+                15063341496,
+                91457980,
+                4495864887,
+                2108545280,
+                10196550667,
+                14147882149,
+                103020541883227,
+                89972436184102,
+                12261813110
+              ],
+              "mode": "cdn",
+              "enabled": false,
+              "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/skyboxes/blue/down.png"
+            },
+            {
+              "name": "Front",
+              "replace_ids": [
+                5099350829,
+                151165224,
+                9070055745,
+                159005370,
+                591058104,
+                600832720,
+                6444884337,
+                144933262,
+                9544504852,
+                153695452,
+                150335628,
+                2673271285,
+                15063442046,
+                91458024,
+                4495865458,
+                16846675816,
+                14147882761,
+                12261809766,
+                135908632589654,
+                84214501374682,
+                10196550367,
+                2108482231
+              ],
+              "mode": "cdn",
+              "enabled": false,
+              "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/skyboxes/blue/front.png"
+            },
+            {
+              "name": "Left",
+              "replace_ids": [
+                5099350829,
+                151165191,
+                9070056786,
+                159005370,
+                591057861,
+                600886090,
+                6444884337,
+                144933244,
+                9544547694,
+                153695320,
+                2673270998,
+                15063367382,
+                91458024,
+                4495866035,
+                150335620,
+                16846688265,
+                14147883091,
+                135908632589654,
+                84214501374682,
+                2108482395,
+                12261809766,
+                10196550128
+              ],
+              "mode": "cdn",
+              "enabled": false,
+              "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/skyboxes/blue/left.png"
+            },
+            {
+              "name": "Right",
+              "replace_ids": [
+                5099350829,
+                151165206,
+                323494067,
+                159005370,
+                591057625,
+                600833862,
+                6444884337,
+                144933299,
+                9544547542,
+                153695383,
+                150335610,
+                2673271813,
+                15063435355,
+                91458024,
+                4495866584,
+                16846695074,
+                14147882405,
+                135908632589654,
+                84214501374682,
+                2108482542,
+                12261809766,
+                10196549902
+              ],
+              "mode": "cdn",
+              "enabled": false,
+              "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/skyboxes/blue/right.png"
+            },
+            {
+              "name": "Up",
+              "replace_ids": [
+                5099350793,
+                151165227,
+                323493360,
+                159006363,
+                591059642,
+                600835177,
+                6412503613,
+                144931564,
+                9544547398,
+                153695471,
+                150335642,
+                2673271464,
+                15063353447,
+                91458002,
+                4495867486,
+                16846663919,
+                14147881297,
+                72960281658487,
+                92138082970751,
+                2108482676,
+                10196567794,
+                12261813678
+              ],
+              "mode": "cdn",
+              "enabled": false,
+              "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/skyboxes/blue/up.png"
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "name": "Yumeko skybox",
+          "expanded": false,
+          "children": [
+            {
+              "name": "Back",
+              "replace_ids": [
+                5099350829,
+                151165214,
+                323494035,
+                159005370,
+                591058823,
+                600830446,
+                6444884337,
+                144933338,
+                9544505500,
+                153695414,
+                150335574,
+                2673271663,
+                15063412549,
+                91458024,
+                4495864450,
+                16846681299,
+                2108482005,
+                14147881792,
+                135908632589654,
+                84214501374682,
+                10196550937,
+                12261809766
+              ],
+              "mode": "cdn",
+              "enabled": false,
+              "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/skyboxes/yumeko/back.png"
+            },
+            {
+              "name": "Down",
+              "replace_ids": [
+                5099350794,
+                151165197,
+                323494368,
+                858422412,
+                591059876,
+                600831635,
+                6444884785,
+                144931530,
+                9544547905,
+                153695352,
+                150335585,
+                2673271148,
+                15063341496,
+                91457980,
+                4495864887,
+                2108545280,
+                10196550667,
+                14147882149,
+                103020541883227,
+                89972436184102,
+                12261813110
+              ],
+              "mode": "cdn",
+              "enabled": false,
+              "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/skyboxes/yumeko/down.png"
+            },
+            {
+              "name": "Front",
+              "replace_ids": [
+                5099350829,
+                151165224,
+                9070055745,
+                159005370,
+                591058104,
+                600832720,
+                6444884337,
+                144933262,
+                9544504852,
+                153695452,
+                150335628,
+                2673271285,
+                15063442046,
+                91458024,
+                4495865458,
+                16846675816,
+                14147882761,
+                12261809766,
+                135908632589654,
+                84214501374682,
+                10196550367,
+                2108482231
+              ],
+              "mode": "cdn",
+              "enabled": false,
+              "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/skyboxes/yumeko/front.png"
+            },
+            {
+              "name": "Left",
+              "replace_ids": [
+                5099350829,
+                151165191,
+                9070056786,
+                159005370,
+                591057861,
+                600886090,
+                6444884337,
+                144933244,
+                9544547694,
+                153695320,
+                2673270998,
+                15063367382,
+                91458024,
+                4495866035,
+                150335620,
+                16846688265,
+                14147883091,
+                135908632589654,
+                84214501374682,
+                2108482395,
+                12261809766,
+                10196550128
+              ],
+              "mode": "cdn",
+              "enabled": false,
+              "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/skyboxes/yumeko/left.png"
+            },
+            {
+              "name": "Right",
+              "replace_ids": [
+                5099350829,
+                151165206,
+                323494067,
+                159005370,
+                591057625,
+                600833862,
+                6444884337,
+                144933299,
+                9544547542,
+                153695383,
+                150335610,
+                2673271813,
+                15063435355,
+                91458024,
+                4495866584,
+                16846695074,
+                14147882405,
+                135908632589654,
+                84214501374682,
+                2108482542,
+                12261809766,
+                10196549902
+              ],
+              "mode": "cdn",
+              "enabled": false,
+              "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/skyboxes/yumeko/right.png"
+            },
+            {
+              "name": "Up",
+              "replace_ids": [
+                5099350793,
+                151165227,
+                323493360,
+                159006363,
+                591059642,
+                600835177,
+                6412503613,
+                144931564,
+                9544547398,
+                153695471,
+                150335642,
+                2673271464,
+                15063353447,
+                91458002,
+                4495867486,
+                16846663919,
+                14147881297,
+                72960281658487,
+                92138082970751,
+                2108482676,
+                10196567794,
+                12261813678
+              ],
+              "mode": "cdn",
+              "enabled": false,
+              "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/skyboxes/yumeko/up.png"
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "name": "Chill gray skybox",
+          "expanded": false,
+          "children": [
+            {
+              "name": "Back",
+              "replace_ids": [
+                5099350829,
+                151165214,
+                323494035,
+                159005370,
+                591058823,
+                600830446,
+                6444884337,
+                144933338,
+                9544505500,
+                153695414,
+                150335574,
+                2673271663,
+                15063412549,
+                91458024,
+                4495864450,
+                16846681299,
+                2108482005,
+                14147881792,
+                135908632589654,
+                84214501374682,
+                10196550937,
+                12261809766
+              ],
+              "mode": "cdn",
+              "enabled": false,
+              "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/skyboxes/chill-gray/back.png"
+            },
+            {
+              "name": "Down",
+              "replace_ids": [
+                5099350794,
+                151165197,
+                323494368,
+                858422412,
+                591059876,
+                600831635,
+                6444884785,
+                144931530,
+                9544547905,
+                153695352,
+                150335585,
+                2673271148,
+                15063341496,
+                91457980,
+                4495864887,
+                2108545280,
+                10196550667,
+                14147882149,
+                103020541883227,
+                89972436184102,
+                12261813110
+              ],
+              "mode": "cdn",
+              "enabled": false,
+              "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/skyboxes/chill-gray/down.png"
+            },
+            {
+              "name": "Front",
+              "replace_ids": [
+                5099350829,
+                151165224,
+                9070055745,
+                159005370,
+                591058104,
+                600832720,
+                6444884337,
+                144933262,
+                9544504852,
+                153695452,
+                150335628,
+                2673271285,
+                15063442046,
+                91458024,
+                4495865458,
+                16846675816,
+                14147882761,
+                12261809766,
+                135908632589654,
+                84214501374682,
+                10196550367,
+                2108482231
+              ],
+              "mode": "cdn",
+              "enabled": false,
+              "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/skyboxes/chill-gray/front.png"
+            },
+            {
+              "name": "Left",
+              "replace_ids": [
+                5099350829,
+                151165191,
+                9070056786,
+                159005370,
+                591057861,
+                600886090,
+                6444884337,
+                144933244,
+                9544547694,
+                153695320,
+                2673270998,
+                15063367382,
+                91458024,
+                4495866035,
+                150335620,
+                16846688265,
+                14147883091,
+                135908632589654,
+                84214501374682,
+                2108482395,
+                12261809766,
+                10196550128
+              ],
+              "mode": "cdn",
+              "enabled": false,
+              "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/skyboxes/chill-gray/left.png"
+            },
+            {
+              "name": "Right",
+              "replace_ids": [
+                5099350829,
+                151165206,
+                323494067,
+                159005370,
+                591057625,
+                600833862,
+                6444884337,
+                144933299,
+                9544547542,
+                153695383,
+                150335610,
+                2673271813,
+                15063435355,
+                91458024,
+                4495866584,
+                16846695074,
+                14147882405,
+                135908632589654,
+                84214501374682,
+                2108482542,
+                12261809766,
+                10196549902
+              ],
+              "mode": "cdn",
+              "enabled": false,
+              "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/skyboxes/chill-gray/right.png"
+            },
+            {
+              "name": "Up",
+              "replace_ids": [
+                5099350793,
+                151165227,
+                323493360,
+                159006363,
+                591059642,
+                600835177,
+                6412503613,
+                144931564,
+                9544547398,
+                153695471,
+                150335642,
+                2673271464,
+                15063353447,
+                91458002,
+                4495867486,
+                16846663919,
+                14147881297,
+                72960281658487,
+                92138082970751,
+                2108482676,
+                10196567794,
+                12261813678
+              ],
+              "mode": "cdn",
+              "enabled": false,
+              "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/skyboxes/chill-gray/up.png"
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "name": "Light pink skybox",
+          "expanded": false,
+          "children": [
+            {
+              "name": "Back",
+              "replace_ids": [
+                5099350829,
+                151165214,
+                323494035,
+                159005370,
+                591058823,
+                600830446,
+                6444884337,
+                144933338,
+                9544505500,
+                153695414,
+                150335574,
+                2673271663,
+                15063412549,
+                91458024,
+                4495864450,
+                16846681299,
+                2108482005,
+                14147881792,
+                135908632589654,
+                84214501374682,
+                10196550937,
+                12261809766
+              ],
+              "mode": "cdn",
+              "enabled": false,
+              "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/skyboxes/light-pink/back.png"
+            },
+            {
+              "name": "Down",
+              "replace_ids": [
+                5099350794,
+                151165197,
+                323494368,
+                858422412,
+                591059876,
+                600831635,
+                6444884785,
+                144931530,
+                9544547905,
+                153695352,
+                150335585,
+                2673271148,
+                15063341496,
+                91457980,
+                4495864887,
+                2108545280,
+                10196550667,
+                14147882149,
+                103020541883227,
+                89972436184102,
+                12261813110
+              ],
+              "mode": "cdn",
+              "enabled": false,
+              "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/skyboxes/light-pink/down.png"
+            },
+            {
+              "name": "Front",
+              "replace_ids": [
+                5099350829,
+                151165224,
+                9070055745,
+                159005370,
+                591058104,
+                600832720,
+                6444884337,
+                144933262,
+                9544504852,
+                153695452,
+                150335628,
+                2673271285,
+                15063442046,
+                91458024,
+                4495865458,
+                16846675816,
+                14147882761,
+                12261809766,
+                135908632589654,
+                84214501374682,
+                10196550367,
+                2108482231
+              ],
+              "mode": "cdn",
+              "enabled": false,
+              "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/skyboxes/light-pink/front.png"
+            },
+            {
+              "name": "Left",
+              "replace_ids": [
+                5099350829,
+                151165191,
+                9070056786,
+                159005370,
+                591057861,
+                600886090,
+                6444884337,
+                144933244,
+                9544547694,
+                153695320,
+                2673270998,
+                15063367382,
+                91458024,
+                4495866035,
+                150335620,
+                16846688265,
+                14147883091,
+                135908632589654,
+                84214501374682,
+                2108482395,
+                12261809766,
+                10196550128
+              ],
+              "mode": "cdn",
+              "enabled": false,
+              "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/skyboxes/light-pink/left.png"
+            },
+            {
+              "name": "Right",
+              "replace_ids": [
+                5099350829,
+                151165206,
+                323494067,
+                159005370,
+                591057625,
+                600833862,
+                6444884337,
+                144933299,
+                9544547542,
+                153695383,
+                150335610,
+                2673271813,
+                15063435355,
+                91458024,
+                4495866584,
+                16846695074,
+                14147882405,
+                135908632589654,
+                84214501374682,
+                2108482542,
+                12261809766,
+                10196549902
+              ],
+              "mode": "cdn",
+              "enabled": false,
+              "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/skyboxes/light-pink/right.png"
+            },
+            {
+              "name": "Up",
+              "replace_ids": [
+                5099350793,
+                151165227,
+                323493360,
+                159006363,
+                591059642,
+                600835177,
+                6412503613,
+                144931564,
+                9544547398,
+                153695471,
+                150335642,
+                2673271464,
+                15063353447,
+                91458002,
+                4495867486,
+                16846663919,
+                14147881297,
+                72960281658487,
+                92138082970751,
+                2108482676,
+                10196567794,
+                12261813678
+              ],
+              "mode": "cdn",
+              "enabled": false,
+              "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/skyboxes/light-pink/up.png"
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "name": "Cyan skybox",
+          "expanded": false,
+          "children": [
+            {
+              "name": "Back",
+              "replace_ids": [
+                5099350829,
+                151165214,
+                323494035,
+                159005370,
+                591058823,
+                600830446,
+                6444884337,
+                144933338,
+                9544505500,
+                153695414,
+                150335574,
+                2673271663,
+                15063412549,
+                91458024,
+                4495864450,
+                16846681299,
+                2108482005,
+                14147881792,
+                135908632589654,
+                84214501374682,
+                10196550937,
+                12261809766
+              ],
+              "mode": "cdn",
+              "enabled": false,
+              "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/skyboxes/cyan/back.png"
+            },
+            {
+              "name": "Down",
+              "replace_ids": [
+                5099350794,
+                151165197,
+                323494368,
+                858422412,
+                591059876,
+                600831635,
+                6444884785,
+                144931530,
+                9544547905,
+                153695352,
+                150335585,
+                2673271148,
+                15063341496,
+                91457980,
+                4495864887,
+                2108545280,
+                10196550667,
+                14147882149,
+                103020541883227,
+                89972436184102,
+                12261813110
+              ],
+              "mode": "cdn",
+              "enabled": false,
+              "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/skyboxes/cyan/down.png"
+            },
+            {
+              "name": "Front",
+              "replace_ids": [
+                5099350829,
+                151165224,
+                9070055745,
+                159005370,
+                591058104,
+                600832720,
+                6444884337,
+                144933262,
+                9544504852,
+                153695452,
+                150335628,
+                2673271285,
+                15063442046,
+                91458024,
+                4495865458,
+                16846675816,
+                14147882761,
+                12261809766,
+                135908632589654,
+                84214501374682,
+                10196550367,
+                2108482231
+              ],
+              "mode": "cdn",
+              "enabled": false,
+              "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/skyboxes/cyan/front.png"
+            },
+            {
+              "name": "Left",
+              "replace_ids": [
+                5099350829,
+                151165191,
+                9070056786,
+                159005370,
+                591057861,
+                600886090,
+                6444884337,
+                144933244,
+                9544547694,
+                153695320,
+                2673270998,
+                15063367382,
+                91458024,
+                4495866035,
+                150335620,
+                16846688265,
+                14147883091,
+                135908632589654,
+                84214501374682,
+                2108482395,
+                12261809766,
+                10196550128
+              ],
+              "mode": "cdn",
+              "enabled": false,
+              "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/skyboxes/cyan/left.png"
+            },
+            {
+              "name": "Right",
+              "replace_ids": [
+                5099350829,
+                151165206,
+                323494067,
+                159005370,
+                591057625,
+                600833862,
+                6444884337,
+                144933299,
+                9544547542,
+                153695383,
+                150335610,
+                2673271813,
+                15063435355,
+                91458024,
+                4495866584,
+                16846695074,
+                14147882405,
+                135908632589654,
+                84214501374682,
+                2108482542,
+                12261809766,
+                10196549902
+              ],
+              "mode": "cdn",
+              "enabled": false,
+              "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/skyboxes/cyan/right.png"
+            },
+            {
+              "name": "Up",
+              "replace_ids": [
+                5099350793,
+                151165227,
+                323493360,
+                159006363,
+                591059642,
+                600835177,
+                6412503613,
+                144931564,
+                9544547398,
+                153695471,
+                150335642,
+                2673271464,
+                15063353447,
+                91458002,
+                4495867486,
+                16846663919,
+                14147881297,
+                72960281658487,
+                92138082970751,
+                2108482676,
+                10196567794,
+                12261813678
+              ],
+              "mode": "cdn",
+              "enabled": false,
+              "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/skyboxes/cyan/up.png"
             }
           ]
         },
@@ -2747,7 +4245,7 @@
     {
       "type": "group",
       "name": "Textures & Misc",
-      "expanded": false,
+      "expanded": true,
       "children": [
         {
           "type": "group",
@@ -2767,7 +4265,7 @@
         {
           "type": "group",
           "name": "UI / icons",
-          "expanded": true,
+          "expanded": false,
           "children": [
             {
               "name": "Grenade icon - Green",
@@ -2823,7 +4321,7 @@
                 110699405244834
               ],
               "mode": "cdn",
-              "enabled": true,
+              "enabled": false,
               "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/yahu/yahu.obj"
             },
             {
@@ -2832,7 +4330,7 @@
                 9320480184
               ],
               "mode": "cdn",
-              "enabled": true,
+              "enabled": false,
               "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/yahu/yahu-texture.png"
             },
             {
@@ -2842,7 +4340,7 @@
                 311395391
               ],
               "mode": "cdn",
-              "enabled": true,
+              "enabled": false,
               "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/yahu/israel-flag.png"
             },
             {
@@ -2851,7 +4349,7 @@
                 6892212425
               ],
               "mode": "cdn",
-              "enabled": true,
+              "enabled": false,
               "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/yahu/israel-flag.png"
             }
           ]
