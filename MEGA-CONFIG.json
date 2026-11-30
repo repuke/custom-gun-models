@@ -700,6 +700,252 @@
             },
             {
               "type": "group",
+              "name": "C25 Red",
+              "expanded": false,
+              "children": [
+                {
+                  "name": "Remove all C25 model",
+                  "replace_ids": [
+                    11195518249,
+                    74172440579943,
+                    74256036366526,
+                    74337045477328,
+                    74859383615019,
+                    77299583231397,
+                    79051336818329,
+                    79410003917755,
+                    79959724452915,
+                    81650368359868,
+                    83550137677694,
+                    85007247332350,
+                    88263411385057,
+                    89319670372547,
+                    89725220876836,
+                    90532659348894,
+                    92030168264130,
+                    92538403676558,
+                    93015944840377,
+                    93087821167040,
+                    93527549943154,
+                    98513896091363,
+                    101934422517203,
+                    102980128607161,
+                    105602413660926,
+                    105917475284496,
+                    107142411132121,
+                    107657798873068,
+                    109516165380965,
+                    112443554104332,
+                    114216866863385,
+                    115197242650320,
+                    121636200069475,
+                    122978762432647,
+                    129439155229301,
+                    131703851299727,
+                    133264936956535,
+                    133544668803572,
+                    134425611125230,
+                    134926645532534,
+                    135212945378704,
+                    135592572631862,
+                    135671105957863,
+                    136366939158881,
+                    139064417235332,
+                    139340787867627,
+                    133677352806453,
+                    3182689627122790,
+                    110752351185487,
+                    70572000615025,
+                    136937482417392,
+                    94049414565869,
+                    93256391161382,
+                    119186075344470,
+                    121650917430050,
+                    95998685460289,
+                    86418872870577,
+                    98176923302829,
+                    113711863650473,
+                    108002063862588,
+                    134896238086931,
+                    82689627122790,
+                    93392368175767,
+                    120190097660161
+                  ],
+                  "mode": "id",
+                  "enabled": false
+                },
+                {
+                  "name": "Body framework 1",
+                  "replace_ids": [
+                    133677352806453
+                  ],
+                  "mode": "cdn",
+                  "enabled": false,
+                  "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/c25/red-body-framework-1.obj"
+                },
+                {
+                  "name": "Body framework 2",
+                  "replace_ids": [
+                    3182689627122790
+                  ],
+                  "mode": "cdn",
+                  "enabled": false,
+                  "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/c25/red-body-framework-2.obj"
+                },
+                {
+                  "name": "Transparent receiver",
+                  "replace_ids": [
+                    110752351185487
+                  ],
+                  "mode": "cdn",
+                  "enabled": false,
+                  "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/c25/red-transparent-receiver.obj"
+                },
+                {
+                  "name": "Magazine",
+                  "replace_ids": [
+                    129442528868139
+                  ],
+                  "mode": "cdn",
+                  "enabled": false,
+                  "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/c25/red-magazine.obj"
+                }
+              ]
+            },
+            {
+              "type": "group",
+              "name": "C25 Vine",
+              "expanded": false,
+              "children": [
+                {
+                  "name": "Remove all C25 model",
+                  "replace_ids": [
+                    11195518249,
+                    74172440579943,
+                    74256036366526,
+                    74337045477328,
+                    74859383615019,
+                    77299583231397,
+                    79051336818329,
+                    79410003917755,
+                    79959724452915,
+                    81650368359868,
+                    83550137677694,
+                    85007247332350,
+                    88263411385057,
+                    89319670372547,
+                    89725220876836,
+                    90532659348894,
+                    92030168264130,
+                    92538403676558,
+                    93015944840377,
+                    93087821167040,
+                    93527549943154,
+                    98513896091363,
+                    101934422517203,
+                    102980128607161,
+                    105602413660926,
+                    105917475284496,
+                    107142411132121,
+                    107657798873068,
+                    109516165380965,
+                    112443554104332,
+                    114216866863385,
+                    115197242650320,
+                    121636200069475,
+                    122978762432647,
+                    129439155229301,
+                    131703851299727,
+                    133264936956535,
+                    133544668803572,
+                    134425611125230,
+                    134926645532534,
+                    135212945378704,
+                    135592572631862,
+                    135671105957863,
+                    136366939158881,
+                    139064417235332,
+                    139340787867627,
+                    133677352806453,
+                    3182689627122790,
+                    110752351185487,
+                    70572000615025,
+                    136937482417392,
+                    94049414565869,
+                    93256391161382,
+                    119186075344470,
+                    121650917430050,
+                    95998685460289,
+                    86418872870577,
+                    98176923302829,
+                    113711863650473,
+                    108002063862588,
+                    134896238086931,
+                    82689627122790,
+                    93392368175767,
+                    120190097660161
+                  ],
+                  "mode": "id",
+                  "enabled": false
+                },
+                {
+                  "name": "Barrel shroud",
+                  "replace_ids": [
+                    93015944840377
+                  ],
+                  "mode": "cdn",
+                  "enabled": false,
+                  "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/c25/vine-barrel-shroud.obj"
+                },
+                {
+                  "name": "Magazine",
+                  "replace_ids": [
+                    109941799287488
+                  ],
+                  "mode": "cdn",
+                  "enabled": false,
+                  "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/c25/vine-magazine.obj"
+                },
+                {
+                  "name": "Upper body",
+                  "replace_ids": [
+                    101934422517203
+                  ],
+                  "mode": "cdn",
+                  "enabled": false,
+                  "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/c25/vine-upper.obj"
+                },
+                {
+                  "name": "Comped suppressor removal",
+                  "replace_ids": [
+                    120190097660161,
+                    138291521066295
+                  ],
+                  "mode": "id",
+                  "enabled": false
+                },
+                {
+                  "name": "Vine stock",
+                  "replace_ids": [
+                    81650368359868
+                  ],
+                  "mode": "cdn",
+                  "enabled": false,
+                  "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/c25/vine-stock.obj"
+                },
+                {
+                  "name": "Bottom receiver",
+                  "replace_ids": [
+                    133677352806453
+                  ],
+                  "mode": "cdn",
+                  "enabled": false,
+                  "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/c25/vine-bottom-receiver.obj"
+                }
+              ]
+            },
+            {
+              "type": "group",
               "name": "C25 Pumpkin",
               "expanded": false,
               "children": [
