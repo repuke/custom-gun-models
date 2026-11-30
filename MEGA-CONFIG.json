@@ -1733,7 +1733,54 @@
               "with_id": 18912724882
             },
             {
-              "name": "Eris OLED",
+              "name": "Kousaku red dot reticle",
+              "replace_ids": [
+                79200171117060
+              ],
+              "mode": "cdn",
+              "enabled": false,
+              "cdn_url": "https://github.com/qrhrqiohj/Fleasion-Asset-Dump/blob/main/Optics/red_dot_small.png?raw=true"
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "name": "Eris OLED (optional)",
+          "expanded": false,
+          "children": [
+            {
+              "name": "Eris OLED - Delta remove",
+              "replace_ids": [
+                96376274804632,
+                139865726470138,
+                90184737982230,
+                103782327175291,
+                113925576518944
+              ],
+              "mode": "cdn",
+              "enabled": false,
+              "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/sights/eris-oled.obj"
+            },
+            {
+              "name": "Eris OLED - Kosaku half OLED",
+              "replace_ids": [
+                105810456108218
+              ],
+              "mode": "cdn",
+              "enabled": false,
+              "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/sights/eris-oled.obj"
+            },
+            {
+              "name": "Remove Kosaku OLED parts",
+              "replace_ids": [
+                7605604580,
+                2659030505
+              ],
+              "mode": "id",
+              "enabled": false
+            },
+            {
+              "name": "Eris OLED - Delta",
               "replace_ids": [
                 90184737982230
               ],
@@ -1742,13 +1789,13 @@
               "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/sights/eris-oled.obj"
             },
             {
-              "name": "Kousaku red dot reticle",
+              "name": "Delta dot -> Kosaku dot",
               "replace_ids": [
-                79200171117060
+                2695037123
               ],
-              "mode": "cdn",
+              "mode": "id",
               "enabled": false,
-              "cdn_url": "https://github.com/qrhrqiohj/Fleasion-Asset-Dump/blob/main/Optics/red_dot_small.png?raw=true"
+              "with_id": 2659030505
             }
           ]
         },
