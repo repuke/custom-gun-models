@@ -302,6 +302,32 @@
             },
             {
               "type": "group",
+              "name": "Type 20 (Winged Barrel)",
+              "expanded": false,
+              "children": [
+                {
+                  "name": "Remove default barrel parts",
+                  "replace_ids": [
+                    100229074494618,
+                    88678851665193,
+                    77371582636255
+                  ],
+                  "mode": "id",
+                  "enabled": true
+                },
+                {
+                  "name": "Winged barrel",
+                  "replace_ids": [
+                    100229074494618
+                  ],
+                  "mode": "cdn",
+                  "enabled": true,
+                  "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/251029c/models/type20/winged-barrel.obj"
+                }
+              ]
+            },
+            {
+              "type": "group",
               "name": "C7A2",
               "expanded": false,
               "children": [
@@ -2966,7 +2992,7 @@
         {
           "type": "group",
           "name": "Arms (wgloves)",
-          "expanded": false,
+          "expanded": true,
           "children": [
             {
               "name": "Remove default left arm",
@@ -3011,6 +3037,15 @@
               "enabled": true
             },
             {
+              "name": "Sosiski right arm (thin)",
+              "replace_ids": [
+                124601434644304
+              ],
+              "mode": "cdn",
+              "enabled": false,
+              "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/a83ae92/models/player/sosiski-right.obj"
+            },
+            {
               "name": "Wgloves left arm",
               "replace_ids": [
                 110770977399083
@@ -3025,7 +3060,7 @@
                 124601434644304
               ],
               "mode": "cdn",
-              "enabled": true,
+              "enabled": false,
               "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/a83ae92/models/player/wgloves-right.obj"
             },
             {
@@ -3036,22 +3071,13 @@
               "mode": "cdn",
               "enabled": false,
               "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/a83ae92/models/player/sosiski-left.obj"
-            },
-            {
-              "name": "Sosiski right arm (thin)",
-              "replace_ids": [
-                124601434644304
-              ],
-              "mode": "cdn",
-              "enabled": false,
-              "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/a83ae92/models/player/sosiski-right.obj"
             }
           ]
         },
         {
           "type": "group",
           "name": "Skeleton arms (762x39z)",
-          "expanded": false,
+          "expanded": true,
           "children": [
             {
               "name": "Skeleton left arm",
@@ -3102,7 +3128,7 @@
                 140242362964055
               ],
               "mode": "id",
-              "enabled": false
+              "enabled": true
             },
             {
               "name": "Sleeves black",
@@ -3145,7 +3171,7 @@
                 111525819308010
               ],
               "mode": "id",
-              "enabled": false
+              "enabled": true
             }
           ]
         },
@@ -3167,7 +3193,7 @@
                 140242362964055
               ],
               "mode": "id",
-              "enabled": false
+              "enabled": true
             },
             {
               "name": "Textured right sleeve",
@@ -3183,7 +3209,7 @@
         {
           "type": "group",
           "name": "Gloves & sleeves",
-          "expanded": false,
+          "expanded": true,
           "children": [
             {
               "name": "Remove gloves (left)",
@@ -3196,7 +3222,7 @@
                 108301009265498
               ],
               "mode": "id",
-              "enabled": false
+              "enabled": true
             },
             {
               "name": "Remove gloves (right)",
@@ -3209,7 +3235,7 @@
                 108301009265498
               ],
               "mode": "id",
-              "enabled": false
+              "enabled": true
             },
             {
               "name": "White sleeves",
@@ -3302,7 +3328,7 @@
     {
       "type": "group",
       "name": "Skyboxes (choose one set)",
-      "expanded": false,
+      "expanded": true,
       "children": [
         {
           "type": "group",
@@ -3894,7 +3920,7 @@
                 12261809766
               ],
               "mode": "cdn",
-              "enabled": true,
+              "enabled": false,
               "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/skyboxes/chill-gray/back.png"
             },
             {
@@ -3923,7 +3949,7 @@
                 12261813110
               ],
               "mode": "cdn",
-              "enabled": true,
+              "enabled": false,
               "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/skyboxes/chill-gray/down.png"
             },
             {
@@ -3953,7 +3979,7 @@
                 2108482231
               ],
               "mode": "cdn",
-              "enabled": true,
+              "enabled": false,
               "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/skyboxes/chill-gray/front.png"
             },
             {
@@ -3983,7 +4009,7 @@
                 10196550128
               ],
               "mode": "cdn",
-              "enabled": true,
+              "enabled": false,
               "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/skyboxes/chill-gray/left.png"
             },
             {
@@ -4013,7 +4039,7 @@
                 10196549902
               ],
               "mode": "cdn",
-              "enabled": true,
+              "enabled": false,
               "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/skyboxes/chill-gray/right.png"
             },
             {
@@ -4043,7 +4069,7 @@
                 12261813678
               ],
               "mode": "cdn",
-              "enabled": true,
+              "enabled": false,
               "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/skyboxes/chill-gray/up.png"
             }
           ]
@@ -4080,7 +4106,7 @@
                 12261809766
               ],
               "mode": "cdn",
-              "enabled": false,
+              "enabled": true,
               "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/skyboxes/light-pink/back.png"
             },
             {
@@ -4109,7 +4135,7 @@
                 12261813110
               ],
               "mode": "cdn",
-              "enabled": false,
+              "enabled": true,
               "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/skyboxes/light-pink/down.png"
             },
             {
@@ -4139,7 +4165,7 @@
                 2108482231
               ],
               "mode": "cdn",
-              "enabled": false,
+              "enabled": true,
               "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/skyboxes/light-pink/front.png"
             },
             {
@@ -4169,7 +4195,7 @@
                 10196550128
               ],
               "mode": "cdn",
-              "enabled": false,
+              "enabled": true,
               "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/skyboxes/light-pink/left.png"
             },
             {
@@ -4199,7 +4225,7 @@
                 10196549902
               ],
               "mode": "cdn",
-              "enabled": false,
+              "enabled": true,
               "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/skyboxes/light-pink/right.png"
             },
             {
@@ -4229,7 +4255,7 @@
                 12261813678
               ],
               "mode": "cdn",
-              "enabled": false,
+              "enabled": true,
               "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/main/models/skyboxes/light-pink/up.png"
             }
           ]
