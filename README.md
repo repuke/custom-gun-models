@@ -14,7 +14,7 @@ Categories: Weapon Models, Sights & Optics, Weapon Sounds, Hit & Kill Effects, P
 
 For groups marked **choose one**, enable one option and leave the others off. The default setup already picks one option per slot.
 
-**v4 additions:** sound library (47 IDs), Blue/Yumeko/Chill gray/Light pink/Cyan skybox packs, RPK-12 model, Godzilla AWS model, plus optional Eris OLED sight, Kousaku reticle, and no-smoke.
+**v5 additions:** Type 20 winged barrel (wings from Poly Pizza / Michael Fuchs), sound library (47 IDs), Blue/Yumeko/Chill gray/Light pink/Cyan skybox packs, RPK-12 model, Godzilla AWS model, plus optional Eris OLED sight, Kousaku reticle, and no-smoke.
 
 After enabling removal or skybox options, rejoin the game so already-loaded assets are requested again.
 
