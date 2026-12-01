@@ -343,16 +343,16 @@
                     90455757757542
                   ],
                   "mode": "id",
-                  "enabled": false
+                  "enabled": true
                 },
                 {
-                  "name": "Winged stock (large)",
+                  "name": "Winged stock (XL)",
                   "replace_ids": [
                     140565761623720
                   ],
                   "mode": "cdn",
-                  "enabled": false,
-                  "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/7b58120/models/type20/winged-stock-large.obj"
+                  "enabled": true,
+                  "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/3f74fde/models/type20/winged-stock-xl.obj"
                 }
               ]
             },
@@ -367,7 +367,7 @@
                     77371582636255
                   ],
                   "mode": "cdn",
-                  "enabled": true,
+                  "enabled": false,
                   "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/b1728a3/models/type20/wings.obj"
                 }
               ]
