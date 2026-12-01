@@ -303,7 +303,7 @@
             {
               "type": "group",
               "name": "Type 20 (Winged Barrel)",
-              "expanded": false,
+              "expanded": true,
               "children": [
                 {
                   "name": "Remove default barrel parts",
@@ -313,7 +313,7 @@
                     77371582636255
                   ],
                   "mode": "id",
-                  "enabled": true
+                  "enabled": false
                 },
                 {
                   "name": "Winged barrel",
@@ -321,8 +321,38 @@
                     100229074494618
                   ],
                   "mode": "cdn",
-                  "enabled": true,
+                  "enabled": false,
                   "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/251029c/models/type20/winged-barrel.obj"
+                }
+              ]
+            },
+            {
+              "type": "group",
+              "name": "Type 20 (Winged Stock)",
+              "expanded": false,
+              "children": [
+                {
+                  "name": "Remove default stock parts",
+                  "replace_ids": [
+                    140565761623720,
+                    73482408845333,
+                    92777249997069,
+                    126815363355989,
+                    121089296610646,
+                    137453410713773,
+                    90455757757542
+                  ],
+                  "mode": "id",
+                  "enabled": true
+                },
+                {
+                  "name": "Winged stock",
+                  "replace_ids": [
+                    140565761623720
+                  ],
+                  "mode": "cdn",
+                  "enabled": true,
+                  "cdn_url": "https://raw.githubusercontent.com/repuke/custom-gun-models/f25014b/models/type20/winged-stock.obj"
                 }
               ]
             },
